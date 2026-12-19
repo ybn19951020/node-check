@@ -24,7 +24,13 @@ def main():
     src_by_key = {}
     for p in pending:
         src_by_key[(str(p["server"]).lower(), int(p["port"]))] = p
-    out = yaml.safe_load((ROOT / "output" / "all.yaml").read_text()) or {}
+    out_path = ROOT / "output" / "all.yaml"
+    if not out_path.exists():
+        rep = {"status": "failed", "failure_reason": "subs-check output missing (output/all.yaml)"}
+        (ROOT / "build-report.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1))
+        print("build status=failed reason=subs-check-output-missing")
+        sys.exit(1)
+    out = yaml.safe_load(out_path.read_text()) or {}
     passed = []
     for p in out.get("proxies") or []:
         if not isinstance(p, dict):
@@ -34,6 +40,7 @@ def main():
         p = {k: v for k, v in p.items() if k != "dialer-proxy"}
         p["_src"] = orig["_src"] if orig else "unknown"
         p["_region"] = orig["_region"] if orig else region(name)
+        p["_region_src"] = orig.get("_region_src", "name") if orig else "name"
         p["_gpt"] = ("GPT" in name)
         passed.append(p)
     # dedupe names
@@ -44,7 +51,7 @@ def main():
             p["name"] = f"{p['name']} #{seen[p['name']]}"
         nodes.append(p)
     ai_pool = [p for p in nodes if p["_region"] in ("日本", "新加坡", "美国")]
-    ai_pool.sort(key=lambda p: (not p["_gpt"], p["_region"] != "日本"))
+    ai_pool.sort(key=lambda p: (p["_region_src"] != "ip", not p["_gpt"], p["_region"] != "日本"))
     ai = ai_pool[:30]
     video = nodes[:50]
     fallback = nodes[:50]
@@ -73,31 +80,38 @@ def main():
             prev_count = len((yaml.safe_load(prev_path.read_text()) or {}).get("proxies") or [])
         except Exception:
             prev_count = 0
-    report = {"passed": len(nodes), "prev": prev_count, "ai": names(ai),
+    report = {"status": "ok", "passed": len(nodes), "prev": prev_count,
+              "added_vs_prev": max(len(nodes) - prev_count, 0),
+              "removed_vs_prev": max(prev_count - len(nodes), 0),
+              "ai_count": len(ai),
+              "ai_region_counts": dict(collections.Counter(p["_region"] for p in ai)),
+              "ai_region_src_counts": dict(collections.Counter(p["_region_src"] for p in ai)),
               "per_source_passed": dict(collections.Counter(p["_src"] for p in nodes))}
-    if len(ai) < 3 or (prev_count and len(nodes) < prev_count * 0.5):
-        report["fallback"] = "kept previous version (anomaly)"
-        (ROOT / "build-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
-        print(json.dumps(report, ensure_ascii=False, indent=1))
-        return
-    if prev_path.exists():
-        (ROOT / "full-test.prev.yaml").write_text(prev_path.read_text())
-    prev_path.write_text(yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False))
-    # update scores survival
+    # update source survival scores even on fallback; zero-pass sources count too
     scores = json.loads((ROOT / "scores.json").read_text())
     collect = json.loads((ROOT / "collect-report.json").read_text())
-    for src, cnt in report["per_source_passed"].items():
-        if src in scores:
+    for src in list(scores):
+        cnt = report["per_source_passed"].get(src, 0)
+        kept = (collect.get(src) or {}).get("kept") or 0
+        if kept:
             scores[src]["passed"] = cnt
-            kept = (collect.get(src) or {}).get("kept") or 0
-            rate = cnt / kept if kept else 0
+            rate = cnt / kept
             scores[src]["survival"] = round(rate, 3)
             scores[src]["low_streak"] = scores[src].get("low_streak", 0) + 1 if rate < 0.2 else 0
             if scores[src]["low_streak"] >= 3:
                 scores[src]["disabled"] = True
     (ROOT / "scores.json").write_text(json.dumps(scores, ensure_ascii=False, indent=1))
+    if len(ai) < 3 or (prev_count and len(nodes) < prev_count * 0.5) or not nodes:
+        report["status"] = "fallback"
+        report["failure_reason"] = (f"anomaly: passed={len(nodes)} prev={prev_count} ai={len(ai)}; kept previous version")
+        (ROOT / "build-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
+        print("build status=fallback passed=%d prev=%d ai=%d" % (len(nodes), prev_count, len(ai)))
+        return
+    if prev_path.exists():
+        (ROOT / "full-test.prev.yaml").write_text(prev_path.read_text())
+    prev_path.write_text(yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False))
     (ROOT / "build-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
-    print(json.dumps(report, ensure_ascii=False, indent=1))
+    print("build status=ok passed=%d prev=%d ai=%d" % (len(nodes), prev_count, len(ai)))
 
 if __name__ == "__main__":
     main()

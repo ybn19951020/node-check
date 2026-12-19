@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Collect nodes from approved GitHub raw files only. Parses node data only;
 never executes source content, never adopts source rules/dns/groups."""
-import json, re, sys, time, urllib.request, collections, pathlib
+import json, re, sys, time, urllib.request, collections, pathlib, socket, ipaddress
+from concurrent.futures import ThreadPoolExecutor
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -28,6 +29,58 @@ def region(name):
         if pat.search(name):
             return r
     return "其他"
+
+CC = {"JP":"日本","SG":"新加坡","US":"美国","HK":"香港","TW":"台湾","KR":"韩国",
+      "CN":"中国","IR":"伊朗","RU":"俄罗斯","VN":"越南"}
+BAD_CC = {"CN","IR","RU","VN"}
+
+def resolve_ip(server):
+    try:
+        ip = ipaddress.ip_address(server)
+        return str(ip) if ip.is_global else None
+    except ValueError:
+        pass
+    try:
+        for info in socket.getaddrinfo(server, None, proto=socket.IPPROTO_TCP):
+            ip = ipaddress.ip_address(info[4][0])
+            if ip.is_global:
+                return str(ip)
+    except Exception:
+        return None
+    return None
+
+def ip_regions(servers):
+    """Resolve servers -> IPs -> country via ip-api.com batch (free, 100/req,
+    15 req/min; we send <=4 batches for <=300 nodes/source, 4s apart).
+    Returns {server: (region_cn, country_code)}. Failures omitted -> name fallback.
+    Note: anycast/CDN IPs geolocate to the CDN edge, not always the exit."""
+    uniq = sorted(set(servers))
+    with ThreadPoolExecutor(max_workers=20) as ex:
+        ips = dict(zip(uniq, ex.map(resolve_ip, uniq)))
+    ip_list = sorted({v for v in ips.values() if v})
+    cc_by_ip = {}
+    for i in range(0, len(ip_list), 100):
+        chunk = ip_list[i:i+100]
+        try:
+            req = urllib.request.Request(
+                "http://ip-api.com/batch?fields=status,countryCode,query",
+                data=json.dumps(chunk).encode(),
+                headers={"Content-Type": "application/json", "User-Agent": "node-check-collector"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                for row in json.loads(r.read().decode()):
+                    if row.get("status") == "success" and row.get("countryCode"):
+                        cc_by_ip[row["query"]] = row["countryCode"]
+        except Exception:
+            pass  # fallback to name region for this chunk
+        if i + 100 < len(ip_list):
+            time.sleep(4)
+    out = {}
+    for s, ip in ips.items():
+        cc = cc_by_ip.get(ip) if ip else None
+        if cc:
+            out[s] = (CC.get(cc, cc), cc)
+    return out
+
 
 def fetch(url, tries=3):
     for i in range(tries):
@@ -96,7 +149,7 @@ def main():
             text = fetch(url)
             entry["fetch_ok"] += 1
         except Exception as e:
-            report[name] = {"error": str(e)[:120]}
+            report[name] = {"error": type(e).__name__ + (f" {e.code}" if hasattr(e, "code") else "")}
             continue
         if "<script" in text.lower() or "curl " in text or "wget " in text:
             entry["disabled"] = True
@@ -146,12 +199,40 @@ def main():
         time.sleep(2)  # polite interval
     # anomaly: many nodes to one strange domain
     dom = collections.Counter(str(p["server"]).lower() for p in all_nodes)
+    # IP-based region tagging (preferred over name); drop bad IP regions
+    ipmap = ip_regions([str(p["server"]).lower() for p in all_nodes])
+    dropped_bad = 0
+    kept_nodes = []
+    for p in all_nodes:
+        hit = ipmap.get(str(p["server"]).lower())
+        if hit:
+            reg, cc = hit
+            if cc in BAD_CC:
+                dropped_bad += 1
+                continue
+            p["_region"] = reg
+            p["_region_src"] = "ip"
+        else:
+            p["_region_src"] = "name"
+        kept_nodes.append(p)
+    all_nodes = kept_nodes
+    report["_dropped_bad_ip_region"] = dropped_bad
+    report["_region_by_ip"] = sum(1 for p in all_nodes if p["_region_src"] == "ip")
+    report["_region_by_name"] = sum(1 for p in all_nodes if p["_region_src"] == "name")
     report["_total_pending"] = len(all_nodes)
     report["_top_server_share"] = round(max(dom.values()) / max(len(all_nodes), 1), 3) if dom else 0
+    failures = [f"{k}: {v.get('error') or v.get('skipped') or v.get('disabled')}"
+                for k, v in report.items() if isinstance(v, dict) and (v.get("error") or v.get("disabled"))]
+    report["_failures"] = failures
+    report["_status"] = "ok" if all_nodes else "failed"
+    if not all_nodes:
+        report["_failure_reason"] = "all sources yielded 0 usable nodes"
     (ROOT / "pending.json").write_text(json.dumps(all_nodes, ensure_ascii=False))
     (ROOT / "collect-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     scores_path.write_text(json.dumps(scores, ensure_ascii=False, indent=1))
-    print(json.dumps(report, ensure_ascii=False, indent=1))
+    print("collect status=%s pending=%d by_ip=%d by_name=%d failures=%d" % (report["_status"], len(all_nodes), report["_region_by_ip"], report["_region_by_name"], len(failures)))
+    if not all_nodes:
+        sys.exit(1)
 
 if __name__ == "__main__":
     main()
