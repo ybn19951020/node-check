@@ -21,6 +21,11 @@
   "kept": 300,
   "pushed": "2026-12-19T09:51:54Z"
  },
- "_total_pending": 332,
- "_top_server_share": 0.096
+ "_dropped_bad_ip_region": 1,
+ "_region_by_ip": 330,
+ "_region_by_name": 1,
+ "_total_pending": 331,
+ "_top_server_share": 0.097,
+ "_failures": [],
+ "_status": "ok"
 }
