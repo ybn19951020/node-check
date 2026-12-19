@@ -1,0 +1,125 @@
+{
+ "mixed-port": 7890,
+ "allow-lan": false,
+ "mode": "rule",
+ "log-level": "info",
+ "external-controller": "127.0.0.1:9090",
+ "dns": {
+  "enable": true,
+  "listen": "0.0.0.0:1053",
+  "ipv6": false,
+  "enhanced-mode": "fake-ip",
+  "fake-ip-range": "198.18.0.1/16",
+  "fake-ip-filter": [
+   "*.lan",
+   "*.local",
+   "localhost.ptlogin2.qq.com",
+   "*.ntp.org",
+   "time.*.com",
+   "time.*.gov",
+   "*.time.*.com",
+   "stun.*",
+   "*.stun.*",
+   "stun.*.*",
+   "msftconnecttest.com",
+   "*.msftconnecttest.com",
+   "msftncsi.com",
+   "*.msftncsi.com",
+   "*.srv.nintendo.net",
+   "*.xboxlive.com",
+   "xbox.*.microsoft.com",
+   "*.battle.net",
+   "*.steamcontent.com"
+  ],
+  "default-nameserver": [
+   "223.5.5.5",
+   "119.29.29.29"
+  ],
+  "nameserver": [
+   "223.5.5.5",
+   "119.29.29.29"
+  ],
+  "proxy-server-nameserver": [
+   "223.5.5.5",
+   "119.29.29.29"
+  ],
+  "fallback": [
+   "https://dns.google/dns-query",
+   "https://cloudflare-dns.com/dns-query"
+  ],
+  "fallback-filter": {
+   "geoip": true,
+   "geoip-code": "CN",
+   "ipcidr": [
+    "240.0.0.0/4"
+   ]
+  },
+  "nameserver-policy": {
+   "geosite:cn": [
+    "223.5.5.5",
+    "119.29.29.29"
+   ],
+   "+.google.com": [
+    "https://dns.google/dns-query",
+    "https://cloudflare-dns.com/dns-query"
+   ],
+   "+.openai.com": [
+    "https://dns.google/dns-query",
+    "https://cloudflare-dns.com/dns-query"
+   ],
+   "+.anthropic.com": [
+    "https://dns.google/dns-query",
+    "https://cloudflare-dns.com/dns-query"
+   ],
+   "+.claude.ai": [
+    "https://dns.google/dns-query",
+    "https://cloudflare-dns.com/dns-query"
+   ],
+   "+.chatgpt.com": [
+    "https://dns.google/dns-query",
+    "https://cloudflare-dns.com/dns-query"
+   ]
+  }
+ },
+ "rules": [
+  "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve",
+  "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
+  "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve",
+  "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve",
+  "IP-CIDR,100.64.0.0/10,DIRECT,no-resolve",
+  "GEOSITE,cn,DIRECT",
+  "GEOIP,CN,DIRECT,no-resolve",
+  "DOMAIN-KEYWORD,doubao,DIRECT",
+  "DOMAIN-KEYWORD,douyin,DIRECT",
+  "DOMAIN-SUFFIX,claude.ai,🤖AI组",
+  "DOMAIN-SUFFIX,claude.com,🤖AI组",
+  "DOMAIN-SUFFIX,claudeusercontent.com,🤖AI组",
+  "DOMAIN-SUFFIX,anthropic.com,🤖AI组",
+  "DOMAIN-SUFFIX,openai.com,🤖AI组",
+  "DOMAIN-SUFFIX,chatgpt.com,🤖AI组",
+  "DOMAIN-SUFFIX,oaistatic.com,🤖AI组",
+  "DOMAIN-SUFFIX,oaiusercontent.com,🤖AI组",
+  "DOMAIN-SUFFIX,gemini.google.com,🤖AI组",
+  "DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖AI组",
+  "DOMAIN-SUFFIX,aistudio.google.com,🤖AI组",
+  "DOMAIN-SUFFIX,antigravity.google,🤖AI组",
+  "DOMAIN-SUFFIX,gstatic.com,🤖AI组",
+  "DOMAIN-SUFFIX,googleapis.com,🤖AI组",
+  "DOMAIN-SUFFIX,googleusercontent.com,🤖AI组",
+  "DOMAIN-SUFFIX,google.com,🤖AI组",
+  "DOMAIN-KEYWORD,antigravity,🤖AI组",
+  "DOMAIN-SUFFIX,youtube.com,📺视频组",
+  "DOMAIN-SUFFIX,youtu.be,📺视频组",
+  "DOMAIN-SUFFIX,googlevideo.com,📺视频组",
+  "DOMAIN-SUFFIX,ytimg.com,📺视频组",
+  "DOMAIN-SUFFIX,ggpht.com,📺视频组",
+  "DOMAIN-SUFFIX,netflix.com,📺视频组",
+  "DOMAIN-SUFFIX,nflxvideo.net,📺视频组",
+  "DOMAIN-SUFFIX,nflxext.com,📺视频组",
+  "DOMAIN-SUFFIX,nflximg.net,📺视频组",
+  "DOMAIN-SUFFIX,nflxso.net,📺视频组",
+  "DOMAIN-SUFFIX,twitch.tv,📺视频组",
+  "DOMAIN-SUFFIX,ttvnw.net,📺视频组",
+  "MATCH,♻️兜底"
+ ]
+}
