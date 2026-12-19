@@ -1,10 +1,6 @@
 name: node-check
 on:
-  schedule:
-    - cron: "17 */6 * * *"
   workflow_dispatch:
-  push:
-    paths: [".github/workflows/node-check.yml"]
 permissions:
   contents: write
 concurrency:
@@ -16,17 +12,30 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Pause switch check
+        id: pause
+        run: |
+          if [ -f PAUSED ] && grep -qiE '^[[:space:]]*(true|1|yes)[[:space:]]*$' PAUSED; then
+            echo "paused=true" >> "$GITHUB_OUTPUT"
+            echo "## Paused: PAUSED switch is on, subscription not updated." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "paused=false" >> "$GITHUB_OUTPUT"
+          fi
       - name: Install python deps
+        if: steps.pause.outputs.paused != 'true'
         run: pip install --quiet pyyaml
       - name: Collect nodes
+        if: steps.pause.outputs.paused != 'true'
         run: python3 scripts/collect.py
       - name: Download subs-check v1.6.6 (pinned + checksum)
+        if: steps.pause.outputs.paused != 'true'
         run: |
           curl -fsSL -o subs-check.tar.gz https://github.com/beck-8/subs-check/releases/download/v1.6.6/subs-check_Linux_x86_64.tar.gz
           echo "5497f03d5535515562fe1f037d2ba230c2f62b14e08a97bd004213c1d993cec6  subs-check.tar.gz" | sha256sum -c -
           tar xzf subs-check.tar.gz
           chmod +x subs-check || chmod +x */subs-check
       - name: Prepare pending subscription + subs-check config
+        if: steps.pause.outputs.paused != 'true'
         run: |
           python3 - <<'PY'
           import json, yaml, pathlib
@@ -51,6 +60,7 @@ jobs:
           print("pending", len(clean))
           PY
       - name: Run subs-check
+        if: steps.pause.outputs.paused != 'true'
         run: |
           python3 -m http.server 8000 >/dev/null 2>&1 &
           BIN=$(find . -maxdepth 2 -name subs-check -type f | head -1)
@@ -59,20 +69,26 @@ jobs:
             if [ -f output/all.yaml ]; then sleep 20; break; fi
             sleep 10
           done
-          tail -20 subs-check.log || true
+          echo "subs-check done; output nodes: $(grep -c '^- name:' output/all.yaml 2>/dev/null || echo 0)"
           test -f output/all.yaml
       - name: Build full-test.yaml
+        if: steps.pause.outputs.paused != 'true'
         run: python3 scripts/build.py
       - name: Report to summary
+        if: always() && steps.pause.outputs.paused != 'true'
         run: |
           {
-            echo "## Node check report"
+            echo "## Node check report (statistics only)"
+            if [ "${{ job.status }}" != "success" ]; then
+              echo "STATUS: FAILED - see failed step above; previous full-test.yaml kept."
+            fi
             echo '```json'
-            cat collect-report.json
-            cat build-report.json
+            cat collect-report.json 2>/dev/null || echo '{"status":"failed","failure_reason":"collect-report.json missing"}'
+            cat build-report.json 2>/dev/null || echo '{"status":"failed","failure_reason":"build-report.json missing"}'
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Commit results
+        if: steps.pause.outputs.paused != 'true'
         run: |
           git config user.name "node-check-bot"
           git config user.email "actions@github.com"
