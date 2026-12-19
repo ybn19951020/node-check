@@ -1,0 +1,40 @@
+{
+ "passed": 84,
+ "prev": 0,
+ "ai": [
+  "🇯🇵JP_2|GPT-JP",
+  "❓Other_1|GPT",
+  "🇯🇵JP_4|GPT",
+  "🇯🇵JP_5|GPT⁺-JP",
+  "🇯🇵JP_6|GPT⁺-JP",
+  "🇯🇵JP_7|GPT⁺-JP",
+  "🇯🇵JP_9|GPT⁺-JP|B007-260618",
+  "🇯🇵JP_10|GPT⁺-JP|B007-260618",
+  "🇯🇵JP_11|GPT⁺-JP|M003-260806",
+  "🇸🇬SG_1|GPT⁺-SG",
+  "🇸🇬SG_2|GPT⁺-SG",
+  "🇺🇸US_1|GPT⁺-US",
+  "🇺🇸US_2|GPT⁺-US",
+  "🇺🇸US_4|GPT⁺-US",
+  "🇺🇸US_5|GPT⁺-US",
+  "🇺🇸US_6|GPT⁺-US",
+  "🇺🇸US_7|GPT⁺-US",
+  "🇺🇸US_8|GPT⁺-US",
+  "🇺🇸US_9|GPT⁺-US",
+  "🇺🇸US_10|GPT⁺-US|A004-260618",
+  "🇺🇸US_11|GPT⁺-US|A004-260618",
+  "❓Other_4|GPT-US|M003-260806",
+  "🇺🇸US_14|GPT⁺-US|B004-260618",
+  "🇺🇸US_15|GPT⁺-US|S004-260618",
+  "🇸🇬SG_4|GPT⁺-SG|M003-260806",
+  "🇺🇸US_16|GPT⁺-US|B006-260618",
+  "🇺🇸US_17|GPT⁺-US|M003-260806",
+  "🇸🇬SG_5|GPT⁺-SG",
+  "❓Other_6|GPT-LT",
+  "🇫🇮FI_1|GPT⁺-FI"
+ ],
+ "per_source_passed": {
+  "haiwanai": 29,
+  "Barabama": 55
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "haiwanai": {
+  "fetched": 160,
+  "kept": 31,
+  "pushed": "2026-12-19T16:06:13Z"
+ },
+ "ifengs007": {
+  "skipped": "stale 330d > 7d",
+  "pushed": "2026-01-23T14:19:40Z"
+ },
+ "jichangx": {
+  "skipped": "repo not found / API fail"
+ },
+ "nodesfree": {
+  "fetched": 7,
+  "kept": 1,
+  "pushed": "2026-12-19T16:21:14Z"
+ },
+ "Barabama": {
+  "fetched": 4104,
+  "kept": 300,
+  "pushed": "2026-12-19T09:51:54Z"
+ },
+ "_total_pending": 332,
+ "_top_server_share": 0.096
+}
