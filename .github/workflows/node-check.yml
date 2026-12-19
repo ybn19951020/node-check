@@ -1,0 +1,81 @@
+name: node-check
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/node-check.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: node-check
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Install python deps
+        run: pip install --quiet pyyaml
+      - name: Collect nodes
+        run: python3 scripts/collect.py
+      - name: Download subs-check v1.6.6 (pinned + checksum)
+        run: |
+          curl -fsSL -o subs-check.tar.gz https://github.com/beck-8/subs-check/releases/download/v1.6.6/subs-check_Linux_x86_64.tar.gz
+          echo "5497f03d5535515562fe1f037d2ba230c2f62b14e08a97bd004213c1d993cec6  subs-check.tar.gz" | sha256sum -c -
+          tar xzf subs-check.tar.gz
+          chmod +x subs-check || chmod +x */subs-check
+      - name: Prepare pending subscription + subs-check config
+        run: |
+          python3 - <<'PY'
+          import json, yaml, pathlib
+          pending = json.loads(pathlib.Path("pending.json").read_text())
+          clean = [{k: v for k, v in p.items() if not k.startswith("_")} for p in pending]
+          pathlib.Path("pending.yaml").write_text(yaml.safe_dump({"proxies": clean}, allow_unicode=True))
+          cfg = {
+              "print-progress": False, "concurrent": 50, "media-concurrent": 20,
+              "speed-concurrent": 10, "shuffle-test-order": True,
+              "check-interval": 100000, "timeout": 5000,
+              "alive-test-url": "http://gstatic.com/generate_204",
+              "min-speed": 64, "download-timeout": 8, "download-mb": 10,
+              "listen-port": ":8199", "rename-node": True,
+              "media-check": True, "media-check-timeout": 5,
+              "platforms": ["openai"],
+              "enable-web-ui": False, "sub-store-port": "",
+              "save-method": "local", "output-dir": "output",
+              "sub-urls-retry": 3, "sub-urls-concurrent": 5,
+              "sub-urls": ["http://127.0.0.1:8000/pending.yaml"],
+          }
+          pathlib.Path("config.yaml").write_text(yaml.safe_dump(cfg, allow_unicode=True))
+          print("pending", len(clean))
+          PY
+      - name: Run subs-check
+        run: |
+          python3 -m http.server 8000 >/dev/null 2>&1 &
+          BIN=$(find . -maxdepth 2 -name subs-check -type f | head -1)
+          timeout 1500 "$BIN" -f config.yaml > subs-check.log 2>&1 &
+          for i in $(seq 1 140); do
+            if [ -f output/all.yaml ]; then sleep 20; break; fi
+            sleep 10
+          done
+          tail -20 subs-check.log || true
+          test -f output/all.yaml
+      - name: Build full-test.yaml
+        run: python3 scripts/build.py
+      - name: Report to summary
+        run: |
+          {
+            echo "## Node check report"
+            echo '```json'
+            cat collect-report.json
+            cat build-report.json
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit results
+        run: |
+          git config user.name "node-check-bot"
+          git config user.email "actions@github.com"
+          git add full-test.yaml full-test.prev.yaml scores.json collect-report.json build-report.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "node-check $(date -u +%F-%H%M)"
+          git push
