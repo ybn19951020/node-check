@@ -76,6 +76,7 @@ jobs:
         run: |
           git config user.name "node-check-bot"
           git config user.email "actions@github.com"
-          git add full-test.yaml full-test.prev.yaml scores.json collect-report.json build-report.json 2>/dev/null || true
+          for f in full-test.yaml full-test.prev.yaml scores.json collect-report.json build-report.json; do [ -f "$f" ] && git add "$f" || true; done
+          git status --short
           git diff --cached --quiet || git commit -m "node-check $(date -u +%F-%H%M)"
           git push
