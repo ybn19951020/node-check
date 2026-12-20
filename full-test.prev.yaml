@@ -67,14 +67,14 @@ dns:
     - https://cloudflare-dns.com/dns-query
 proxies:
 - cipher: aes-256-gcm
-  name: ❓Other_1|GPT
+  name: 🇯🇵JP_1|GPT-JP
   password: '123456'
   port: 5555
   server: 8.209.245.25
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: ❓Other_2|GPT-JP
+  name: ❓Other_1|GPT-JP
   password: '123456'
   port: 5555
   server: 8.216.9.217
@@ -88,7 +88,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_1|GPT
+  name: ❓Other_2|GPT-JP
   password: '123456'
   port: 5555
   server: 8.216.18.189
@@ -111,14 +111,14 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_3|GPT⁺-JP
+  name: 🇯🇵JP_3|GPT⁺
   password: '123456'
   port: 5555
   server: 8.216.6.19
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: ❓Other_3|GPT-JP
+  name: 🇯🇵JP_4|GPT-JP
   password: '123456'
   port: 5555
   server: 8.216.14.14
@@ -158,7 +158,7 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
-  name: 🇯🇵JP_4|GPT⁺-JP
+  name: 🇯🇵JP_5|GPT⁺-JP
   password: UX82473651
   port: 443
   server: logical-kodiak.otter826.click
@@ -167,6 +167,13 @@ proxies:
   sni: logical-kodiak.otter826.click
   tls: true
   type: trojan
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇬🇧GB_1|GPT⁺-GB
+  password: n87cM0Lv7Y3T
+  port: 443
+  server: 66.163.117.245
+  type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱NL_1|GPT⁺-NL
@@ -246,7 +253,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
-  name: 🇯🇵JP_5|GPT⁺-JP
+  name: 🇯🇵JP_6|GPT⁺-JP
   password: UX82473651
   port: 443
   server: 94.177.131.173
@@ -285,7 +292,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵JP_6|GPT⁺-JP
+  name: 🇯🇵JP_7|GPT⁺-JP
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -340,7 +347,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇫🇮FI_1|GPT
+  name: 🇫🇮FI_1
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   port: 40647
   server: 213.176.92.148
@@ -349,7 +356,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 929bd1552ca3
-  name: 🇳🇱NL_3|GPT-NL
+  name: 🇳🇱NL_3|GPT⁺-NL
   network: grpc
   port: 443
   reality-opts:
@@ -400,7 +407,7 @@ proxies:
   sni: docs.microsoft.com
   tls: true
   type: anytls
-- name: 🇯🇵JP_7|GPT⁺-JP
+- name: 🇯🇵JP_8
   network: ws
   port: 443
   server: 43.170.8.95
@@ -459,7 +466,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-128-gcm
-  name: 🇬🇧GB_1|GPT⁺-GB|A001-260618
+  name: 🇬🇧GB_2|GPT⁺-GB|A001-260618
   password: shadowsocks
   port: 443
   server: 141.98.101.182
@@ -467,7 +474,7 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: ❓Other_4|B006-260618
+  name: 🇳🇱NL_5|GPT⁺-NL|B006-260618
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.190
@@ -478,7 +485,7 @@ proxies:
   - ''
   alterId: '0'
   cipher: auto
-  name: 🇺🇸US_12|GPT⁺|M003-260806
+  name: 🇺🇸US_12|GPT-US|M003-260806
   network: ws
   packet-encoding: xudp
   port: 8443
@@ -496,7 +503,7 @@ proxies:
     path: /lMnsZUN4/
   xudp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_5|GPT⁺-NL|B007-260618
+  name: 🇳🇱NL_6|GPT⁺-NL|B007-260618
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.199
@@ -504,7 +511,7 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_6|GPT⁺-NL|B007-260618
+  name: 🇳🇱NL_7|GPT⁺-NL|B007-260618
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.62
@@ -522,7 +529,7 @@ proxies:
   type: trojan
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_7|GPT⁺-NL|A004-260618
+  name: 🇳🇱NL_8|GPT⁺-NL|A004-260618
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 443
   server: 193.29.139.235
@@ -530,7 +537,7 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB_2|GPT⁺-GB|B007-260618
+  name: 🇬🇧GB_3|GPT⁺-GB|B007-260618
   password: ~4HT,}bC@heiRai
   port: 8388
   server: 67.159.56.5
@@ -557,10 +564,18 @@ proxies:
     path: /
   xudp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_8|GPT⁺-NL|B007-260618
+  name: 🇳🇱NL_9|GPT⁺-NL|B007-260618
   password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
   port: 1080
   server: 213.176.16.147
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪DE_4|GPT⁺-DE|B007-260618
+  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
+  port: 1080
+  server: 80.253.251.2
   sub_tag: B007-260618
   type: ss
   udp: true
@@ -585,7 +600,7 @@ proxies:
     path: /xh
   xudp: true
 - client-fingerprint: chrome
-  name: 🇩🇪DE_4|GPT⁺-DE|M003-260806
+  name: 🇩🇪DE_5|GPT⁺-DE|M003-260806
   network: ws
   packet-encoding: xudp
   port: 2083
@@ -604,7 +619,7 @@ proxies:
     path: /
   xudp: true
 - cipher: chacha20-ietf-poly1305
-  name: ❓Other_5|B007-260618
+  name: ❓Other_3|GPT|B007-260618
   password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
   port: 43558
   server: 130.49.189.158
@@ -615,7 +630,7 @@ proxies:
   - ''
   alterId: '0'
   cipher: auto
-  name: ❓Other_6|M003-260806
+  name: ❓Other_4|GPT|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -633,7 +648,7 @@ proxies:
     path: /ws
   xudp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_9|GPT⁺-NL|A004-260618
+  name: 🇳🇱NL_10|GPT⁺-NL|A004-260618
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.206
@@ -641,7 +656,7 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: ❓Other_7|B007-260618
+  name: ❓Other_5|GPT-AL|B007-260618
   password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
   port: 43558
   server: 130.49.189.158
@@ -649,7 +664,7 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_10|GPT⁺-NL|B007-260618
+  name: 🇳🇱NL_11|GPT⁺-NL|B007-260618
   password: CJmTCCx7Ltud
   port: 443
   server: 108.181.122.170
@@ -665,7 +680,7 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_11|GPT⁺-NL|A004-260618
+  name: 🇳🇱NL_12|GPT⁺-NL|A004-260618
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.79
@@ -681,7 +696,7 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_12|GPT⁺-NL|A004-260618
+  name: 🇳🇱NL_13|GPT⁺-NL|A004-260618
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.193
@@ -689,7 +704,7 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 🇩🇪DE_5|GPT⁺-DE|A004-260618
+  name: 🇩🇪DE_6|GPT⁺-DE|A004-260618
   network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
@@ -700,7 +715,7 @@ proxies:
   type: trojan
   udp: true
 - cipher: aes-128-gcm
-  name: 🇬🇧GB_3|GPT⁺-GB|A001-260618
+  name: 🇬🇧GB_4|GPT⁺-GB|A001-260618
   password: shadowsocks
   port: 443
   server: 141.98.101.181
@@ -735,17 +750,6 @@ proxies:
   sub_tag: S004-260618
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: 🇸🇬SG_4|GPT⁺-SG|M003-260806
-  network: tcp
-  password: sshs8_6481354771
-  port: 2087
-  server: 86.38.247.109
-  skip-cert-verify: true
-  sni: ul-singapore1.09vpn.com
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
 - cipher: aes-256-gcm
   name: 🇺🇸US_16|GPT⁺-US|B006-260618
   password: itzvpn@321
@@ -764,7 +768,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_18
+  name: 🇺🇸US_18|GPT-US
   network: ws
   port: 443
   server: 172.66.0.1
@@ -796,7 +800,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: ❓Other_8|GPT⁺
+  name: 🇪🇪EE_1|GPT⁺-EE
   port: 443
   reality-opts:
     public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
@@ -811,7 +815,7 @@ proxies:
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇸🇬SG_5|GPT⁺-SG
+  name: 🇸🇬SG_4|GPT⁺-SG
   port: 443
   reality-opts:
     public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
@@ -824,6 +828,41 @@ proxies:
   type: vless
   udp: true
   uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+- client-fingerprint: chrome
+  name: 🇫🇮FI_2|GPT⁺-FI
+  network: ws
+  port: 443
+  server: 104.21.84.217
+  servername: ws.holograms.media
+  skip-cert-verify: false
+  sni: ws.holograms.media
+  tls: true
+  type: vless
+  udp: true
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  ws-opts:
+    headers:
+      Host: ws.holograms.media
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: ❓Other_6|GPT⁺-US|M003-260806
+  network: ws
+  packet-encoding: xudp
+  port: 8443
+  server: 104.21.91.53
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+  xudp: true
 - cipher: aes-256-gcm
   name: 🇺🇸US_19|GPT⁺-US|A004-260618
   password: kDWvXYZoTBcGkC4
@@ -847,7 +886,7 @@ proxies:
   - h3
   client-fingerprint: chrome
   encryption: none
-  name: 🇺🇸US_20|GPT-US|F003-260618
+  name: 🇺🇸US_20|GPT⁺-US|F003-260618
   network: xhttp
   packet-encoding: xudp
   port: 443
@@ -863,25 +902,23 @@ proxies:
     mode: auto
     path: /kF81GTyEIKl5kCFh9lbczbn
   xudp: true
-- client-fingerprint: firefox
-  name: 🇺🇸US_21|GPT⁺-DE|M003-260806
-  network: ws
-  packet-encoding: xudp
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇺🇸US_21|GPT⁺-US|M003-260806
+  network: xhttp
   port: 443
-  server: 185.18.250.2
-  servername: worker3.najefe48575.workers.dev
+  server: rrrrr.260920-006.ccwu.cc
+  servername: rrrrr.260920-006.ccwu.cc
   sub_tag: M003-260806
   tls: true
   type: vless
   udp: true
-  uuid: b792e0ce-39c4-4d50-b83f-9080139bf3e0
-  ws-opts:
-    headers:
-      Host: worker3.najefe48575.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/67.0.3396.99 Safari/537.36
-    path: /ZSwEHuFy9lC7zgDp
-  xudp: true
+  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+  xhttp-opts:
+    host: rrrrr.260920-006.ccwu.cc
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
 - client-fingerprint: chrome
   name: 🇭🇰HK_5|A004-260618
   network: tcp
@@ -893,11 +930,47 @@ proxies:
   sub_tag: A004-260618
   type: trojan
   udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_22|M003-260806
+  network: ws
+  packet-encoding: xudp
+  port: 8443
+  server: 104.21.0.1
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇺🇸US_23|GPT⁺-US|P002-260618
+  network: xhttp
+  port: 443
+  server: n0.x99999999x-s.kdns.fr
+  servername: n0.x99999999x-s.kdns.fr
+  sub_tag: P002-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
+  xhttp-opts:
+    host: n0.x99999999x-s.kdns.fr
+    mode: auto
+    path: /FFgiB9ysBc3lhy3G4OSbb2Z9DxA
 - alpn:
   - h3
   client-fingerprint: chrome
   encryption: none
-  name: 🇺🇸US_22|B004-260618
+  name: 🇺🇸US_24|GPT⁺-US|B004-260618
   network: xhttp
   packet-encoding: xudp
   port: 443
@@ -913,8 +986,42 @@ proxies:
     mode: auto
     path: /kF81GTyEIKl5kCFh9lbczbn
   xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇺🇸US_25|GPT⁺-US|M003-260806
+  network: xhttp
+  port: 443
+  server: rrrrr.r0-4.cc.cd
+  servername: rrrrr.r0-4.cc.cd
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  xhttp-opts:
+    host: rrrrr.r0-4.cc.cd
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: 🇺🇸US_26|GPT⁺-US|M003-260806
+  network: xhttp
+  port: 443
+  server: bbbbbb.1111-08.ccwu.cc
+  servername: bbbbbb.1111-08.ccwu.cc
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+  xhttp-opts:
+    host: bbbbbb.1111-08.ccwu.cc
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_8|GPT⁺-JP|B007-260618
+  name: 🇯🇵JP_9|GPT⁺-JP|B007-260618
   password: 3eOFeNssde7PYYMv
   port: 443
   server: 84.247.155.196
@@ -922,7 +1029,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_9|GPT⁺-JP|B007-260618
+  name: 🇯🇵JP_10|GPT⁺-JP|B007-260618
   password: 3eOFeNssde7PYYMv
   port: 80
   server: 84.247.155.196
@@ -930,7 +1037,7 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_6|GPT⁺-SG|A004-260618
+  name: 🇸🇬SG_5|GPT⁺-SG|A004-260618
   network: tcp
   password: UX82473651
   port: 443
@@ -940,20 +1047,7 @@ proxies:
   sub_tag: A004-260618
   type: trojan
   udp: true
-- client-fingerprint: chrome
-  name: ❓Other_9|A004-260618
-  network: tcp
-  packet-encoding: xudp
-  port: 56045
-  server: 156.226.168.118
-  servername: 156.226.168.118
-  sub_tag: A004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: d482e657-ef11-45d1-8fc9-1533a26ae35a
-  xudp: true
-- name: ❓Other_10|GPT⁺|M003-260806
+- name: 🇯🇵JP_11|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -986,18 +1080,17 @@ proxy-groups:
 - name: 🤖AI组
   type: url-test
   proxies:
-  - ❓Other_1|GPT
+  - 🇯🇵JP_1|GPT-JP
+  - ❓Other_1|GPT-JP
   - ❓Other_2|GPT-JP
-  - 🇯🇵JP_1|GPT
-  - 🇯🇵JP_3|GPT⁺-JP
-  - ❓Other_3|GPT-JP
-  - 🇯🇵JP_4|GPT⁺-JP
+  - 🇯🇵JP_3|GPT⁺
+  - 🇯🇵JP_4|GPT-JP
   - 🇯🇵JP_5|GPT⁺-JP
   - 🇯🇵JP_6|GPT⁺-JP
   - 🇯🇵JP_7|GPT⁺-JP
-  - 🇯🇵JP_8|GPT⁺-JP|B007-260618
   - 🇯🇵JP_9|GPT⁺-JP|B007-260618
-  - ❓Other_10|GPT⁺|M003-260806
+  - 🇯🇵JP_10|GPT⁺-JP|B007-260618
+  - 🇯🇵JP_11|GPT⁺-JP|M003-260806
   - 🇸🇬SG_1|GPT⁺-SG
   - 🇸🇬SG_2|GPT⁺-SG
   - 🇺🇸US_2|GPT⁺-US
@@ -1008,14 +1101,15 @@ proxy-groups:
   - 🇺🇸US_9|GPT⁺-US
   - 🇺🇸US_10|GPT⁺-US|A004-260618
   - 🇺🇸US_11|GPT⁺-US|A004-260618
-  - 🇺🇸US_12|GPT⁺|M003-260806
+  - 🇺🇸US_12|GPT-US|M003-260806
   - 🇩🇪DE_2|GPT⁺-DE|M003-260806
   - 🇩🇪DE_3|GPT⁺-DE|M003-260806
-  - 🇩🇪DE_4|GPT⁺-DE|M003-260806
+  - 🇩🇪DE_5|GPT⁺-DE|M003-260806
+  - ❓Other_4|GPT|M003-260806
   - 🇺🇸US_13|GPT⁺-US|A004-260618
   - 🇺🇸US_14|GPT⁺-US|B004-260618
   - 🇺🇸US_15|GPT⁺-US|S004-260618
-  - 🇸🇬SG_4|GPT⁺-SG|M003-260806
+  - 🇺🇸US_16|GPT⁺-US|B006-260618
   url: https://www.gstatic.com/generate_204
   interval: 600
   tolerance: 150
@@ -1023,18 +1117,19 @@ proxy-groups:
 - name: 📺视频组
   type: url-test
   proxies:
-  - ❓Other_1|GPT
-  - ❓Other_2|GPT-JP
+  - 🇯🇵JP_1|GPT-JP
+  - ❓Other_1|GPT-JP
   - 🇸🇬SG_1|GPT⁺-SG
-  - 🇯🇵JP_1|GPT
+  - ❓Other_2|GPT-JP
   - 🇸🇬SG_2|GPT⁺-SG
   - 🇯🇵JP_2|GPT⁺-JP
-  - 🇯🇵JP_3|GPT⁺-JP
-  - ❓Other_3|GPT-JP
+  - 🇯🇵JP_3|GPT⁺
+  - 🇯🇵JP_4|GPT-JP
   - 🇺🇸US_1|GPT⁺-US
   - 🇺🇸US_2|GPT⁺-US
   - 🇸🇬SG_3|GPT⁺-SG
-  - 🇯🇵JP_4|GPT⁺-JP
+  - 🇯🇵JP_5|GPT⁺-JP
+  - 🇬🇧GB_1|GPT⁺-GB
   - 🇳🇱NL_1|GPT⁺-NL
   - 🇦🇹AT_1|GPT⁺-AT
   - 🇮🇹IT_1|GPT⁺-IT
@@ -1043,36 +1138,35 @@ proxy-groups:
   - 🇺🇸US_4|GPT⁺-US
   - 🇺🇸US_5|GPT⁺-US
   - 🇺🇸US_6|GPT⁺-US
-  - 🇯🇵JP_5|GPT⁺-JP
+  - 🇯🇵JP_6|GPT⁺-JP
   - 🇺🇸US_7|GPT⁺-US
   - 🇺🇸US_8|GPT⁺-US
-  - 🇯🇵JP_6|GPT⁺-JP
+  - 🇯🇵JP_7|GPT⁺-JP
   - 🇨🇦CA_2|GPT⁺-CA
   - 🇺🇸US_9|GPT⁺-US
   - 🇳🇱NL_2|GPT⁺-NL
   - 🇪🇸ES_1|GPT⁺-ES
-  - 🇫🇮FI_1|GPT
-  - 🇳🇱NL_3|GPT-NL
+  - 🇫🇮FI_1
+  - 🇳🇱NL_3|GPT⁺-NL
   - 🇹🇼TW_1|GPT⁺-TW
   - 🇭🇰HK_1|GPT⁺-TW
   - 🇹🇼TW_2|GPT⁺-TW
   - 🇭🇰HK_2|GPT⁺-TW
-  - 🇯🇵JP_7|GPT⁺-JP
+  - 🇯🇵JP_8
   - 🇺🇸US_10|GPT⁺-US|A004-260618
   - 🇳🇱NL_4|GPT⁺-NL
   - 🇩🇪DE_1|GPT⁺-DE|B004-260618
   - 🇺🇸US_11|GPT⁺-US|A004-260618
-  - 🇬🇧GB_1|GPT⁺-GB|A001-260618
-  - ❓Other_4|B006-260618
-  - 🇺🇸US_12|GPT⁺|M003-260806
-  - 🇳🇱NL_5|GPT⁺-NL|B007-260618
+  - 🇬🇧GB_2|GPT⁺-GB|A001-260618
+  - 🇳🇱NL_5|GPT⁺-NL|B006-260618
+  - 🇺🇸US_12|GPT-US|M003-260806
   - 🇳🇱NL_6|GPT⁺-NL|B007-260618
+  - 🇳🇱NL_7|GPT⁺-NL|B007-260618
   - 🇩🇪DE_2|GPT⁺-DE|M003-260806
-  - 🇳🇱NL_7|GPT⁺-NL|A004-260618
-  - 🇬🇧GB_2|GPT⁺-GB|B007-260618
+  - 🇳🇱NL_8|GPT⁺-NL|A004-260618
+  - 🇬🇧GB_3|GPT⁺-GB|B007-260618
   - 🇩🇪DE_3|GPT⁺-DE|M003-260806
-  - 🇳🇱NL_8|GPT⁺-NL|B007-260618
-  - 🇨🇭CH_1|GPT⁺-CH|B007-260618
+  - 🇳🇱NL_9|GPT⁺-NL|B007-260618
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
@@ -1084,18 +1178,19 @@ proxy-groups:
   - 📺视频组
   - ♻️兜底
   - DIRECT
-  - ❓Other_1|GPT
-  - ❓Other_2|GPT-JP
+  - 🇯🇵JP_1|GPT-JP
+  - ❓Other_1|GPT-JP
   - 🇸🇬SG_1|GPT⁺-SG
-  - 🇯🇵JP_1|GPT
+  - ❓Other_2|GPT-JP
   - 🇸🇬SG_2|GPT⁺-SG
   - 🇯🇵JP_2|GPT⁺-JP
-  - 🇯🇵JP_3|GPT⁺-JP
-  - ❓Other_3|GPT-JP
+  - 🇯🇵JP_3|GPT⁺
+  - 🇯🇵JP_4|GPT-JP
   - 🇺🇸US_1|GPT⁺-US
   - 🇺🇸US_2|GPT⁺-US
   - 🇸🇬SG_3|GPT⁺-SG
-  - 🇯🇵JP_4|GPT⁺-JP
+  - 🇯🇵JP_5|GPT⁺-JP
+  - 🇬🇧GB_1|GPT⁺-GB
   - 🇳🇱NL_1|GPT⁺-NL
   - 🇦🇹AT_1|GPT⁺-AT
   - 🇮🇹IT_1|GPT⁺-IT
@@ -1104,85 +1199,91 @@ proxy-groups:
   - 🇺🇸US_4|GPT⁺-US
   - 🇺🇸US_5|GPT⁺-US
   - 🇺🇸US_6|GPT⁺-US
-  - 🇯🇵JP_5|GPT⁺-JP
+  - 🇯🇵JP_6|GPT⁺-JP
   - 🇺🇸US_7|GPT⁺-US
   - 🇺🇸US_8|GPT⁺-US
-  - 🇯🇵JP_6|GPT⁺-JP
+  - 🇯🇵JP_7|GPT⁺-JP
   - 🇨🇦CA_2|GPT⁺-CA
   - 🇺🇸US_9|GPT⁺-US
   - 🇳🇱NL_2|GPT⁺-NL
   - 🇪🇸ES_1|GPT⁺-ES
-  - 🇫🇮FI_1|GPT
-  - 🇳🇱NL_3|GPT-NL
+  - 🇫🇮FI_1
+  - 🇳🇱NL_3|GPT⁺-NL
   - 🇹🇼TW_1|GPT⁺-TW
   - 🇭🇰HK_1|GPT⁺-TW
   - 🇹🇼TW_2|GPT⁺-TW
   - 🇭🇰HK_2|GPT⁺-TW
-  - 🇯🇵JP_7|GPT⁺-JP
+  - 🇯🇵JP_8
   - 🇺🇸US_10|GPT⁺-US|A004-260618
   - 🇳🇱NL_4|GPT⁺-NL
   - 🇩🇪DE_1|GPT⁺-DE|B004-260618
   - 🇺🇸US_11|GPT⁺-US|A004-260618
-  - 🇬🇧GB_1|GPT⁺-GB|A001-260618
-  - ❓Other_4|B006-260618
-  - 🇺🇸US_12|GPT⁺|M003-260806
-  - 🇳🇱NL_5|GPT⁺-NL|B007-260618
+  - 🇬🇧GB_2|GPT⁺-GB|A001-260618
+  - 🇳🇱NL_5|GPT⁺-NL|B006-260618
+  - 🇺🇸US_12|GPT-US|M003-260806
   - 🇳🇱NL_6|GPT⁺-NL|B007-260618
+  - 🇳🇱NL_7|GPT⁺-NL|B007-260618
   - 🇩🇪DE_2|GPT⁺-DE|M003-260806
-  - 🇳🇱NL_7|GPT⁺-NL|A004-260618
-  - 🇬🇧GB_2|GPT⁺-GB|B007-260618
+  - 🇳🇱NL_8|GPT⁺-NL|A004-260618
+  - 🇬🇧GB_3|GPT⁺-GB|B007-260618
   - 🇩🇪DE_3|GPT⁺-DE|M003-260806
-  - 🇳🇱NL_8|GPT⁺-NL|B007-260618
+  - 🇳🇱NL_9|GPT⁺-NL|B007-260618
+  - 🇩🇪DE_4|GPT⁺-DE|B007-260618
   - 🇨🇭CH_1|GPT⁺-CH|B007-260618
-  - 🇩🇪DE_4|GPT⁺-DE|M003-260806
-  - ❓Other_5|B007-260618
-  - ❓Other_6|M003-260806
-  - 🇳🇱NL_9|GPT⁺-NL|A004-260618
-  - ❓Other_7|B007-260618
-  - 🇳🇱NL_10|GPT⁺-NL|B007-260618
+  - 🇩🇪DE_5|GPT⁺-DE|M003-260806
+  - ❓Other_3|GPT|B007-260618
+  - ❓Other_4|GPT|M003-260806
+  - 🇳🇱NL_10|GPT⁺-NL|A004-260618
+  - ❓Other_5|GPT-AL|B007-260618
+  - 🇳🇱NL_11|GPT⁺-NL|B007-260618
   - 🇿🇦ZA_1|GPT⁺-ZA|A001-260618
-  - 🇳🇱NL_11|GPT⁺-NL|A004-260618
-  - 🇺🇸US_13|GPT⁺-US|A004-260618
   - 🇳🇱NL_12|GPT⁺-NL|A004-260618
-  - 🇩🇪DE_5|GPT⁺-DE|A004-260618
-  - 🇬🇧GB_3|GPT⁺-GB|A001-260618
+  - 🇺🇸US_13|GPT⁺-US|A004-260618
+  - 🇳🇱NL_13|GPT⁺-NL|A004-260618
+  - 🇩🇪DE_6|GPT⁺-DE|A004-260618
+  - 🇬🇧GB_4|GPT⁺-GB|A001-260618
   - 🇺🇸US_14|GPT⁺-US|B004-260618
   - 🇺🇸US_15|GPT⁺-US|S004-260618
-  - 🇸🇬SG_4|GPT⁺-SG|M003-260806
   - 🇺🇸US_16|GPT⁺-US|B006-260618
   - 🇺🇸US_17|GPT⁺-US|M003-260806
-  - 🇺🇸US_18
+  - 🇺🇸US_18|GPT-US
   - 🇹🇼TW_3|GPT⁺-TW
   - 🇭🇰HK_3|GPT⁺-TW
-  - ❓Other_8|GPT⁺
-  - 🇸🇬SG_5|GPT⁺-SG
+  - 🇪🇪EE_1|GPT⁺-EE
+  - 🇸🇬SG_4|GPT⁺-SG
+  - 🇫🇮FI_2|GPT⁺-FI
+  - ❓Other_6|GPT⁺-US|M003-260806
   - 🇺🇸US_19|GPT⁺-US|A004-260618
   - 🇭🇰HK_4|A004-260618
-  - 🇺🇸US_20|GPT-US|F003-260618
-  - 🇺🇸US_21|GPT⁺-DE|M003-260806
+  - 🇺🇸US_20|GPT⁺-US|F003-260618
+  - 🇺🇸US_21|GPT⁺-US|M003-260806
   - 🇭🇰HK_5|A004-260618
-  - 🇺🇸US_22|B004-260618
-  - 🇯🇵JP_8|GPT⁺-JP|B007-260618
+  - 🇺🇸US_22|M003-260806
+  - 🇺🇸US_23|GPT⁺-US|P002-260618
+  - 🇺🇸US_24|GPT⁺-US|B004-260618
+  - 🇺🇸US_25|GPT⁺-US|M003-260806
+  - 🇺🇸US_26|GPT⁺-US|M003-260806
   - 🇯🇵JP_9|GPT⁺-JP|B007-260618
-  - 🇸🇬SG_6|GPT⁺-SG|A004-260618
-  - ❓Other_9|A004-260618
-  - ❓Other_10|GPT⁺|M003-260806
+  - 🇯🇵JP_10|GPT⁺-JP|B007-260618
+  - 🇸🇬SG_5|GPT⁺-SG|A004-260618
+  - 🇯🇵JP_11|GPT⁺-JP|M003-260806
   - 🇹🇼TW_4|GPT⁺-TW|A004-260618
 - name: ♻️兜底
   type: url-test
   proxies:
-  - ❓Other_1|GPT
-  - ❓Other_2|GPT-JP
+  - 🇯🇵JP_1|GPT-JP
+  - ❓Other_1|GPT-JP
   - 🇸🇬SG_1|GPT⁺-SG
-  - 🇯🇵JP_1|GPT
+  - ❓Other_2|GPT-JP
   - 🇸🇬SG_2|GPT⁺-SG
   - 🇯🇵JP_2|GPT⁺-JP
-  - 🇯🇵JP_3|GPT⁺-JP
-  - ❓Other_3|GPT-JP
+  - 🇯🇵JP_3|GPT⁺
+  - 🇯🇵JP_4|GPT-JP
   - 🇺🇸US_1|GPT⁺-US
   - 🇺🇸US_2|GPT⁺-US
   - 🇸🇬SG_3|GPT⁺-SG
-  - 🇯🇵JP_4|GPT⁺-JP
+  - 🇯🇵JP_5|GPT⁺-JP
+  - 🇬🇧GB_1|GPT⁺-GB
   - 🇳🇱NL_1|GPT⁺-NL
   - 🇦🇹AT_1|GPT⁺-AT
   - 🇮🇹IT_1|GPT⁺-IT
@@ -1191,36 +1292,35 @@ proxy-groups:
   - 🇺🇸US_4|GPT⁺-US
   - 🇺🇸US_5|GPT⁺-US
   - 🇺🇸US_6|GPT⁺-US
-  - 🇯🇵JP_5|GPT⁺-JP
+  - 🇯🇵JP_6|GPT⁺-JP
   - 🇺🇸US_7|GPT⁺-US
   - 🇺🇸US_8|GPT⁺-US
-  - 🇯🇵JP_6|GPT⁺-JP
+  - 🇯🇵JP_7|GPT⁺-JP
   - 🇨🇦CA_2|GPT⁺-CA
   - 🇺🇸US_9|GPT⁺-US
   - 🇳🇱NL_2|GPT⁺-NL
   - 🇪🇸ES_1|GPT⁺-ES
-  - 🇫🇮FI_1|GPT
-  - 🇳🇱NL_3|GPT-NL
+  - 🇫🇮FI_1
+  - 🇳🇱NL_3|GPT⁺-NL
   - 🇹🇼TW_1|GPT⁺-TW
   - 🇭🇰HK_1|GPT⁺-TW
   - 🇹🇼TW_2|GPT⁺-TW
   - 🇭🇰HK_2|GPT⁺-TW
-  - 🇯🇵JP_7|GPT⁺-JP
+  - 🇯🇵JP_8
   - 🇺🇸US_10|GPT⁺-US|A004-260618
   - 🇳🇱NL_4|GPT⁺-NL
   - 🇩🇪DE_1|GPT⁺-DE|B004-260618
   - 🇺🇸US_11|GPT⁺-US|A004-260618
-  - 🇬🇧GB_1|GPT⁺-GB|A001-260618
-  - ❓Other_4|B006-260618
-  - 🇺🇸US_12|GPT⁺|M003-260806
-  - 🇳🇱NL_5|GPT⁺-NL|B007-260618
+  - 🇬🇧GB_2|GPT⁺-GB|A001-260618
+  - 🇳🇱NL_5|GPT⁺-NL|B006-260618
+  - 🇺🇸US_12|GPT-US|M003-260806
   - 🇳🇱NL_6|GPT⁺-NL|B007-260618
+  - 🇳🇱NL_7|GPT⁺-NL|B007-260618
   - 🇩🇪DE_2|GPT⁺-DE|M003-260806
-  - 🇳🇱NL_7|GPT⁺-NL|A004-260618
-  - 🇬🇧GB_2|GPT⁺-GB|B007-260618
+  - 🇳🇱NL_8|GPT⁺-NL|A004-260618
+  - 🇬🇧GB_3|GPT⁺-GB|B007-260618
   - 🇩🇪DE_3|GPT⁺-DE|M003-260806
-  - 🇳🇱NL_8|GPT⁺-NL|B007-260618
-  - 🇨🇭CH_1|GPT⁺-CH|B007-260618
+  - 🇳🇱NL_9|GPT⁺-NL|B007-260618
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
