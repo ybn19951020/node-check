@@ -1,18 +1,21 @@
 {
- "status": "ok",
- "passed": 201,
- "prev": 90,
- "added_vs_prev": 111,
- "removed_vs_prev": 0,
+ "status": "fallback",
+ "passed": 77,
+ "prev": 201,
+ "added_vs_prev": 0,
+ "removed_vs_prev": 124,
  "ai_count": 30,
  "ai_region_counts": {
-  "日本": 30
+  "日本": 9,
+  "美国": 18,
+  "新加坡": 3
  },
  "ai_region_src_counts": {
   "ip": 30
  },
  "per_source_passed": {
-  "haiwanai": 30,
-  "Barabama": 171
- }
+  "haiwanai": 43,
+  "Barabama": 34
+ },
+ "failure_reason": "anomaly: passed=77 prev=201 ai=30; kept previous version"
 }
