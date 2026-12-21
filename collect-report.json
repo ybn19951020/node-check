@@ -1,8 +1,8 @@
 {
  "haiwanai": {
   "fetched": 160,
-  "kept": 43,
-  "pushed": "2026-12-20T16:06:13Z"
+  "kept": 35,
+  "pushed": "2026-12-21T09:30:51Z"
  },
  "ifengs007": {
   "skipped": "stale 332d > 7d",
@@ -15,15 +15,15 @@
   "skipped": "disabled"
  },
  "Barabama": {
-  "fetched": 4918,
+  "fetched": 5158,
   "kept": 300,
-  "pushed": "2026-12-20T09:56:35Z"
+  "pushed": "2026-12-21T11:32:18Z"
  },
- "_dropped_bad_ip_region": 7,
- "_region_by_ip": 336,
+ "_dropped_bad_ip_region": 5,
+ "_region_by_ip": 330,
  "_region_by_name": 0,
- "_total_pending": 336,
- "_top_server_share": 0.095,
+ "_total_pending": 330,
+ "_top_server_share": 0.097,
  "_failures": [],
  "_status": "ok"
 }
