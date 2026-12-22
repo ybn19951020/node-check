@@ -1,9 +1,11 @@
 {
  "haiwanai": {
-  "skipped": "repo not found / API fail"
+  "fetched": 160,
+  "kept": 38,
+  "pushed": "2026-12-22T16:05:49Z"
  },
  "ifengs007": {
-  "skipped": "stale 332d > 7d",
+  "skipped": "stale 333d > 7d",
   "pushed": "2026-01-23T14:19:40Z"
  },
  "jichangx": {
@@ -13,15 +15,15 @@
   "skipped": "disabled"
  },
  "Barabama": {
-  "fetched": 5158,
+  "fetched": 5040,
   "kept": 300,
-  "pushed": "2026-12-21T11:32:18Z"
+  "pushed": "2026-12-22T11:01:37Z"
  },
- "_dropped_bad_ip_region": 4,
- "_region_by_ip": 296,
+ "_dropped_bad_ip_region": 3,
+ "_region_by_ip": 335,
  "_region_by_name": 0,
- "_total_pending": 296,
- "_top_server_share": 0.108,
+ "_total_pending": 335,
+ "_top_server_share": 0.09,
  "_failures": [],
  "_status": "ok"
 }
