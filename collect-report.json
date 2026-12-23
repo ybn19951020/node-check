@@ -1,8 +1,8 @@
 {
  "haiwanai": {
-  "fetched": 160,
-  "kept": 42,
-  "pushed": "2026-12-23T09:30:47Z"
+  "fetched": 159,
+  "kept": 47,
+  "pushed": "2026-12-23T16:05:58Z"
  },
  "ifengs007": {
   "skipped": "stale 334d > 7d",
@@ -20,10 +20,10 @@
   "pushed": "2026-12-23T11:10:39Z"
  },
  "_dropped_bad_ip_region": 5,
- "_region_by_ip": 337,
+ "_region_by_ip": 342,
  "_region_by_name": 0,
- "_total_pending": 337,
- "_top_server_share": 0.033,
+ "_total_pending": 342,
+ "_top_server_share": 0.035,
  "_failures": [],
  "_status": "ok"
 }
