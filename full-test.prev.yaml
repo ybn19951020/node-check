@@ -66,443 +66,228 @@ dns:
     - https://dns.google/dns-query
     - https://cloudflare-dns.com/dns-query
 proxies:
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪DE_1|GPT⁺-DE
+  port: 11371
+  server: 64.204.147.123
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪DE_2|GPT⁺-DE
+  port: 1270
+  server: 64.204.147.107
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_1|GPT⁺-JP
+  name: 🇮🇹IT_1|GPT⁺-IT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.36
+  skip-cert-verify: false
+  tls: false
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE_3|GPT⁺-DE
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 136.176.200.9
-  skip-cert-verify: true
+  server: 64.204.147.117
+  skip-cert-verify: false
   tls: false
   type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_2|GPT
-  password: '123456'
-  port: 5555
-  server: 8.211.174.60
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_3|GPT⁺-JP
-  password: '123456'
-  port: 5555
-  server: 47.74.18.249
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_4|GPT⁺-JP
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.18
-  skip-cert-verify: true
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1|GPT-US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.110.53.234
-  skip-cert-verify: true
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_2|GPT⁺-US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.110.54.186
-  skip-cert-verify: true
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_3|GPT⁺-US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.61.119
-  skip-cert-verify: true
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 🇺🇸US_4|GPT⁺-US
-  password: shadowsocks
-  port: 443
-  server: 173.244.56.6
-  skip-cert-verify: true
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 🇺🇸US_5|GPT⁺-US
-  password: shadowsocks
-  port: 443
-  server: 173.244.56.9
-  skip-cert-verify: true
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: 🇯🇵JP_5|GPT⁺-JP
-  password: UX82473651
-  port: 443
-  server: 94.177.131.173
-  servername: logical-kodiak.otter826.click
-  skip-cert-verify: true
-  sni: logical-kodiak.otter826.click
-  tls: true
-  type: trojan
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_6|GPT⁺-JP
-  password: '123456'
-  port: 5555
-  server: 8.216.17.52
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇨🇦CA_1|GPT⁺-CA
-  password: PmCqK98WqhSC
-  port: 443
-  server: 134.195.198.163
-  skip-cert-verify: true
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇺🇸US_6|GPT⁺-US
-  password: H12pAAJYL
-  port: 443
-  server: 108.181.133.138
-  skip-cert-verify: true
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_7|GPT⁺-JP
-  password: '123456'
-  port: 5555
-  server: 8.216.9.42
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_8|GPT⁺-JP
-  password: '123456'
-  port: 5555
-  server: 8.216.6.223
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇺🇸US_7|GPT⁺-US
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.192.61
-  servername: cloudflare.com
-  skip-cert-verify: true
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  name: 🇯🇵JP_9|GPT⁺-JP
-  password: UX82473651
-  port: 443
-  server: logical-kodiak.otter826.click
-  servername: logical-kodiak.otter826.click
-  skip-cert-verify: true
-  sni: logical-kodiak.otter826.click
-  tls: true
-  type: trojan
-  udp: true
-- name: 🇦🇺AU_1|GPT⁺-AU
-  password: UX82473651
-  port: 443
-  server: 87.121.33.34
-  servername: liked-doe.otter826.click
-  skip-cert-verify: true
-  sni: liked-doe.otter826.click
-  tls: true
-  type: trojan
-  udp: true
-- name: 🇺🇸US_8|GPT⁺-US
-  password: dHv013vydkcElOjBP24jhj
-  port: 8443
-  server: 107.174.218.92
-  servername: 107.174.218.92
-  skip-cert-verify: true
-  sni: 107.174.218.92
-  tls: true
-  type: trojan
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_9|GPT⁺-US
-  password: pKEW8JPByTVTLtM
-  port: 443
-  server: 15.204.247.244
-  skip-cert-verify: true
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇿🇦ZA_1|GPT⁺-ZA
-  password: aduB9HGxQHjA2SBMRjkHX6
-  port: 443
-  server: 102.37.156.224
-  type: ss
-  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇸🇬SG_1|GPT⁺-SG
+  name: 🇮🇹IT_2|GPT⁺-IT
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.114.88
+  server: 202.50.253.106
   servername: cloudflare.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: cloudflare.com
   tls: true
   type: vless
-  udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇦🇺AU_2|GPT⁺-AU
-  password: UX82473651
-  port: 443
-  server: liked-doe.otter826.click
-  servername: liked-doe.otter826.click
-  skip-cert-verify: true
-  sni: liked-doe.otter826.click
-  tls: true
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇺🇸US_10|GPT⁺-US
+  name: 🇩🇪DE_4|GPT⁺-DE
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.201.52
+  server: 64.204.147.241
   servername: cloudflare.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: cloudflare.com
   tls: true
   type: vless
-  udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: chacha20-ietf-poly1305
-  name: 🇦🇹AT_1|GPT⁺-AT
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  port: 8388
-  server: 152.53.1.57
+- cipher: aes-256-gcm
+  name: 🇪🇸ES_1|GPT⁺-ES
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.81
+  skip-cert-verify: false
+  tls: false
   type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇺🇸US_11|GPT⁺-US
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.182.79
-  servername: cloudflare.com
-  skip-cert-verify: true
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_12|GPT⁺-US
-  port: 1270
-  server: 76.9.109.71
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇺🇸US_13|GPT⁺-US
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.249.164.7
-  servername: cloudflare.com
-  skip-cert-verify: true
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_14|GPT⁺-US
-  port: 1270
-  server: 76.9.109.53
+  name: 🇮🇹IT_3|GPT⁺-IT
+  port: 11371
+  server: 202.50.253.33
   servername: xmfhlpy.com
-  skip-cert-verify: true
   sni: xmfhlpy.com
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇨🇦CA_2|GPT⁺-CA
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.12.127
+  name: 🇮🇹IT_4|GPT⁺-IT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.45
+  skip-cert-verify: false
+  tls: false
   type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_3|GPT⁺-CA
-  port: 1270
-  server: 178.93.212.80
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇸🇬SG_2|GPT⁺-SG
-  password: UX82473651
-  port: 443
-  server: 45.135.228.80
-  servername: faithful-lemming.otter826.click
-  skip-cert-verify: true
-  sni: faithful-lemming.otter826.click
-  tls: true
-  type: trojan
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_4|GPT⁺-CA
-  port: 11371
-  server: 178.93.212.177
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_5|GPT⁺-CA
-  port: 11371
-  server: 178.93.212.96
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG_3|GPT⁺-SG
-  port: 1270
-  server: 158.173.142.208
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇦🇺AU_3|GPT⁺-AU
-  password: UX82473651
-  port: 443
-  server: glad-mallard.otter826.click
-  servername: glad-mallard.otter826.click
-  skip-cert-verify: true
-  sni: glad-mallard.otter826.click
-  tls: true
-  type: trojan
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_6|GPT⁺-CA
-  port: 11371
-  server: 178.93.212.51
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_15|GPT⁺-US
-  port: 11371
-  server: 173.232.182.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_16|GPT⁺-US
-  port: 1270
-  server: 173.232.182.62
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 🇺🇸US_17|GPT⁺-US
-  port: 11371
-  server: 173.232.182.159
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_1|GPT⁺-NL
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 82.38.31.162
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_2|GPT⁺-NL
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.178
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_10|GPT⁺-JP
-  password: 3eOFeNssde7PYYMv
-  port: 80
-  server: 84.247.155.196
-  skip-cert-verify: true
+  name: 🇮🇹IT_5|GPT⁺-IT
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.119
+  skip-cert-verify: false
+  tls: false
+  type: ss
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 929bd1552ca3
+  name: 🇳🇱NL_1
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
+    short-id: fc8e5fe34703dbb7
+  server: 199.19.77.87
+  servername: a5f590g.nl26.hopnode.icu
+  skip-cert-verify: false
+  sni: a5f590g.nl26.hopnode.icu
+  tls: true
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+- alterId: 0
+  cipher: auto
+  name: 🇪🇸ES_2|GPT⁺-ES
+  port: 11371
+  server: 151.247.78.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_1|GPT⁺-US
+  port: 1270
+  server: 158.173.4.208
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  name: 🇺🇸US_2|GPT⁺-US
+  network: ws
+  port: 443
+  server: 188.164.248.110
+  servername: imanvipreserved.pages.dev
+  skip-cert-verify: false
+  sni: imanvipreserved.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
+  ws-opts:
+    headers:
+      Host: imanvipreserved.pages.dev
+    path: /
+- name: 🇺🇸US_3|GPT⁺-US
+  network: ws
+  port: 443
+  server: 185.193.29.123
+  servername: notls.lukongtou.eu.org
+  skip-cert-verify: false
+  sni: notls.lukongtou.eu.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  ws-opts:
+    headers:
+      Host: notls.lukongtou.eu.org
+    path: Telegram-WangCai2🇨🇳
+- client-fingerprint: chrome
+  name: 🇺🇸US_4|GPT⁺-US
+  network: ws
+  port: 2087
+  server: 104.17.136.102
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: rezanoori4295.pages.dev
+    path: /
+- client-fingerprint: firefox
+  name: ❓Other_1|GPT
+  port: 443
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  server: 196.196.148.85
+  servername: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  sni: 5d0319t.nl7.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- client-fingerprint: chrome
+  name: 🇺🇸US_5|GPT⁺-US
+  network: ws
+  port: 2083
+  server: 172.67.74.177
+  servername: edge.yzkvm.top
+  skip-cert-verify: false
+  sni: edge.yzkvm.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  ws-opts:
+    headers:
+      Host: edge.yzkvm.top
+    path: /
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_1|GPT⁺-JP
+  password: '123456'
+  port: 5555
+  server: 47.91.15.175
+  skip-cert-verify: false
   tls: false
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: 🇭🇰HK_1|GPT-TW
-  password: 0324fbc29561
-  port: 443
-  server: 5641sdds.df6h451rh.xin
-  servername: images.ctfassets.net
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  tls: true
-  type: anytls
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇵🇱PL_1|GPT⁺-PL
@@ -518,6 +303,35 @@ proxies:
   udp: true
   uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
 - client-fingerprint: chrome
+  name: 🇳🇱NL_2|GPT⁺-NL
+  port: 443
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  server: 5d0319t.nl7.h1clayd.click
+  servername: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  sni: 5d0319t.nl7.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇨🇦CA_1|GPT⁺-CA
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.93.212.52
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
   name: 🇳🇱NL_3|GPT⁺-NL
   port: 443
   reality-opts:
@@ -532,7 +346,7 @@ proxies:
   udp: true
   uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
 - client-fingerprint: chrome
-  name: 🇺🇸US_18
+  name: 🇺🇸US_6
   network: ws
   port: 443
   server: 172.67.232.109
@@ -548,7 +362,210 @@ proxies:
       Host: cfapex-tvbs747.pages.dev
     path: /?ed=2048
 - client-fingerprint: chrome
-  name: 🇺🇸US_19|GPT⁺-US|M003-260806
+  name: 🇺🇸US_7|GPT⁺-US
+  network: ws
+  port: 443
+  server: 104.26.14.111
+  servername: cj1-e06.pages.dev
+  skip-cert-verify: false
+  sni: cj1-e06.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
+  ws-opts:
+    headers:
+      Host: cj1-e06.pages.dev
+    path: /fp=chrome
+- client-fingerprint: chrome
+  name: 🇰🇷KR_1|GPT⁺-US
+  network: ws
+  port: 443
+  server: 123.111.169.70
+  servername: cj1-e06.pages.dev
+  skip-cert-verify: false
+  sni: cj1-e06.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
+  ws-opts:
+    headers:
+      Host: cj1-e06.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: 🇮🇹IT_6|GPT⁺-US
+  network: ws
+  port: 443
+  server: 45.147.250.39
+  servername: cj1-e06.pages.dev
+  skip-cert-verify: false
+  sni: cj1-e06.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
+  ws-opts:
+    headers:
+      Host: cj1-e06.pages.dev
+    path: /?ed=2560fp=random
+- name: 🇺🇸US_8|GPT⁺-US
+  network: ws
+  port: 443
+  server: 43.174.195.1
+  servername: kv.074167.xyz
+  skip-cert-verify: false
+  sni: kv.074167.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
+  ws-opts:
+    headers:
+      Host: kv.074167.xyz
+    path: /
+- client-fingerprint: chrome
+  name: 🇺🇸US_9|GPT⁺-SG
+  network: ws
+  port: 443
+  server: help1.digikala-aparat-zula.com
+  servername: wallweb8.pages.dev
+  skip-cert-verify: false
+  sni: wallweb8.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
+  ws-opts:
+    headers:
+      Host: wallweb8.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: 🇺🇸US_10|GPT⁺-US
+  network: ws
+  port: 2087
+  server: 8.35.211.73
+  servername: d39333476.pages.dev
+  skip-cert-verify: false
+  sni: d39333476.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+  ws-opts:
+    headers:
+      Host: d39333476.pages.dev
+    path: /resource
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇺🇸US_11|GPT⁺
+  network: ws
+  password: vP!XvZBNdw.e*ddSgmH!
+  port: 2096
+  server: 188.114.96.3
+  servername: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+  skip-cert-verify: false
+  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    path: /tr/ZFttmjSqvda5ohOQ?ed=2560
+- name: 🇺🇸US_12
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  servername: zaintest.vuclip.com.r3xxe.eu.cc
+  skip-cert-verify: false
+  sni: zaintest.vuclip.com.r3xxe.eu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: c148c68d-aba0-44b8-8f93-ded816246e2c
+  ws-opts:
+    headers:
+      Host: zaintest.vuclip.com.r3xxe.eu.cc
+    path: /us-gllc
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇺🇸US_13|GPT⁺-DE
+  network: ws
+  password: vP!XvZBNdw.e*ddSgmH!
+  port: 2096
+  server: 104.19.9.47
+  servername: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
+  skip-cert-verify: false
+  sni: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    path: /tr/lqCTAonDgcErIZylZuNyy?ed=2560
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇩🇪DE_5|GPT⁺-DE
+  network: ws
+  port: 443
+  server: 130.17.13.115
+  servername: app-base-njw3ky.pages.dev
+  skip-cert-verify: false
+  sni: app-base-njw3ky.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  ws-opts:
+    headers:
+      Host: app-base-njw3ky.pages.dev
+    path: /ws?ip=130.17.13.115:443
+- client-fingerprint: chrome
+  name: 🇩🇪DE_6|GPT⁺-NL
+  network: ws
+  port: 443
+  server: 107.189.17.141
+  servername: app-base-njw3ky.pages.dev
+  skip-cert-verify: false
+  sni: app-base-njw3ky.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  ws-opts:
+    headers:
+      Host: app-base-njw3ky.pages.dev
+    path: /ws?ip=107.189.17.141:443
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇺🇸US_14|GPT⁺-DE
+  network: ws
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  port: 8443
+  server: 108.62.160.192
+  servername: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  skip-cert-verify: false
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+- client-fingerprint: chrome
+  name: 🇯🇵JP_2|GPT⁺-JP|B007-260618
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: logical-kodiak.otter826.click
+  skip-cert-verify: false
+  sni: logical-kodiak.otter826.click
+  sub_tag: B007-260618
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_15|GPT⁺-US|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -566,9 +583,67 @@ proxies:
         like Gecko) Chrome/55.0.2883.87 Safari/537.36
     path: /
   xudp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE_7|M003-260806
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 66.151.43.131
+  servername: xinlove.pages.dev
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 62b94836-6a13-433f-958c-f40362e9c272
+  ws-opts:
+    headers:
+      Host: xinlove.pages.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 7.1.2; Redmi 4X Build/N2G47H) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
+    path: /proxyip=147.90.229.229,147.90.229.226,146.185.156.65,2.56.212.172,81.22.132.136,188.226.164.231,188.226.171.114,77.83.85.158
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇨🇭CH_1|GPT⁺-CH|M003-260806
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 172.67.159.162
+  servername: abibas.nl.eu.org
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  ws-opts:
+    headers:
+      Host: abibas.nl.eu.org
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /l33tLhx0SFASG4l9FERJ1g
+  xudp: true
+- client-fingerprint: safari
+  encryption: none
+  name: 🇸🇬SG_1|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 627
+  server: 142.91.101.39
+  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2bbe123-c4a6-40a7-ac21-8919d0ca2030
+  ws-opts:
+    headers:
+      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/49.0.2623.112 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
 - client-fingerprint: firefox
   encryption: none
-  name: 🇺🇸US_20|GPT⁺-DE|M003-260806
+  name: 🇺🇸US_16|GPT⁺-DE|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -586,8 +661,27 @@ proxies:
         Gecko) Chrome/36.0.1985.125 Safari/537.36
     path: /FVY1GD1e5FxKmN08
   xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_17|GPT⁺-US|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 2096
+  server: 172.67.251.210
+  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.67 Safari/537.36
+    path: /
+  xudp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_21|GPT⁺-US|A004-260618
+  name: 🇺🇸US_18|GPT⁺-US|A004-260618
   password: pKEW8JPByTVTLtM
   port: 4444
   server: 15.204.247.244
@@ -595,7 +689,7 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: firefox
-  name: 🇺🇸US_22|GPT⁺-DE|M003-260806
+  name: 🇺🇸US_19|GPT⁺-DE|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -614,7 +708,7 @@ proxies:
     path: /NxEvrDKOG7eWhZ20
   xudp: true
 - client-fingerprint: firefox
-  name: 🇺🇸US_23|GPT⁺-DE|M003-260806
+  name: 🇺🇸US_20|GPT⁺-DE|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -635,7 +729,7 @@ proxies:
 - alpn:
   - http/1.1
   encryption: none
-  name: 🇺🇸US_24|GPT⁺-DE|M003-260806
+  name: 🇺🇸US_21|GPT⁺-DE|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -655,6 +749,25 @@ proxies:
     max-early-data: 2560
     path: /0df6c30383d404f8
   xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_22|GPT⁺-US|M003-260806
+  network: ws
+  packet-encoding: xudp
+  port: 2096
+  server: 172.64.152.9
+  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1610 Build/MMB29M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
+    path: /
+  xudp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱NL_4|GPT⁺-NL|A003-260618
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -664,7 +777,7 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: firefox
-  name: 🇺🇸US_25|GPT⁺-DE|B006-260618
+  name: 🇺🇸US_23|GPT⁺-DE|B006-260618
   network: ws
   packet-encoding: xudp
   port: 443
@@ -683,7 +796,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_26|GPT⁺-CA|M003-260806
+  name: 🇺🇸US_24|GPT⁺-US|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -710,7 +823,7 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_27|GPT⁺-DE|M003-260806
+  name: 🇺🇸US_25|GPT⁺-DE|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -731,7 +844,7 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: 🇺🇸US_28|B004-260618
+  name: 🇺🇸US_26|GPT-DE|B004-260618
   network: ws
   password: bpb-trojan
   port: 443
@@ -749,7 +862,7 @@ proxies:
     max-early-data: 2560
     path: /tr
 - client-fingerprint: chrome
-  name: 🇺🇸US_29|GPT⁺-DE|M003-260806
+  name: 🇺🇸US_27|GPT⁺-DE|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -767,6 +880,25 @@ proxies:
         Gecko) Chrome/41.0.2272.76 Safari/537.36
     path: /
   xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_28|GPT⁺-US|M003-260806
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 141.98.41.20
+  servername: v1n3.11676767.xyz
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.67 Safari/537.36
+    path: /picture/lessons
+  xudp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱NL_6|GPT⁺-NL
   password: oZIoA69Q8yhcQV8ka3Pa3A
@@ -775,7 +907,38 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_30|GPT⁺|M003-260806
+  name: 🇸🇬SG_2|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 20205
+  server: 185.220.68.226
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6dcb1301-7446-4393-ac95-be93812d952a
+  ws-opts:
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 5.1; A1601 Build/LMY47I) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/52.0.2743.98 Mobile Safari/537.36
+    path: /@Marisa_kristifp=chrome
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪DE_8|GPT⁺-DE|R002-260618
+  network: tcp
+  port: 11371
+  server: 64.204.147.150
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  name: 🇺🇸US_29|GPT⁺-US|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -794,7 +957,27 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_31|GPT⁺|B004-260618
+  encryption: none
+  name: 🇺🇸US_30|GPT⁺-JP|M003-260806
+  network: ws
+  packet-encoding: xudp
+  port: 1916
+  server: 172.105.241.119
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 405d9a78-0f44-427c-80b2-969f8025c085
+  ws-opts:
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_31|GPT⁺-DE|B004-260618
   network: ws
   packet-encoding: xudp
   port: 443
@@ -812,6 +995,27 @@ proxies:
         like Gecko) Chrome/57.0.2987.133 Safari/537.36
     path: /
   xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_32|GPT⁺-DE|M003-260806
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: medium.com
+  servername: rayan-007.maxima.dpdns.org
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: rayan-007.maxima.dpdns.org
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; Redmi 4A Build/MMB29M; wv) AppleWebKit/537.36
+        (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
+    max-early-data: 2560
+    path: /
+  xudp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱NL_7|GPT⁺-NL|A004-260618
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -821,7 +1025,7 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 🇭🇰HK_2|A004-260618
+  name: 🇭🇰HK_1|A004-260618
   network: tcp
   password: UX82473651
   port: 443
@@ -832,7 +1036,26 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 🇩🇪DE_1|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_3|GPT⁺-SG|M003-260806
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 209.97.163.209
+  servername: v1n3.11676767.xyz
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/55.0.2883.87 Safari/537.36
+    path: /%2Fpicture%2Flessons
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇩🇪DE_9|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 21
@@ -860,7 +1083,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇺🇸US_32|GPT⁺-DE|B007-260618
+  name: 🇺🇸US_33|GPT⁺-DE|B007-260618
   network: ws
   packet-encoding: xudp
   port: 443
@@ -879,7 +1102,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_33|GPT⁺-DE|M003-260806
+  name: 🇺🇸US_34|GPT⁺-DE|M003-260806
   network: ws
   packet-encoding: xudp
   port: 8443
@@ -897,8 +1120,16 @@ proxies:
         (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
     path: /
   xudp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_35|GPT⁺-US|A004-260618
+  password: pKEW8JPByTVTLtM
+  port: 443
+  server: 15.204.247.244
+  sub_tag: A004-260618
+  type: ss
+  udp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_34|GPT-US|M003-260806
+  name: 🇺🇸US_36|GPT⁺-US|M003-260806
   network: ws
   packet-encoding: xudp
   port: 2083
@@ -916,28 +1147,27 @@ proxies:
         Gecko) Chrome/46.0.2490.80 Safari/537.36
     path: /comics/ads/threadfp=chrome
   xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇬🇧GB_1|GPT|B004-260618
+- encryption: none
+  name: 🇺🇸US_37|GPT⁺-US|M003-260806
   network: ws
   packet-encoding: xudp
-  port: 52014
-  server: 57.129.130.34
-  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-  sub_tag: B004-260618
+  port: 443
+  server: 104.16.253.248
+  servername: dkt9xnol9qmo.k67412042.workers.dev
+  sub_tag: M003-260806
   tls: true
   type: vless
   udp: true
-  uuid: dbd6583b-cea2-4c81-8da7-d4a62108edbe
+  uuid: fa8bf33c-5684-499d-a793-83cadaa213c5
   ws-opts:
     headers:
-      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-      User-Agent: Mozilla/5.0 (X11; Datanyze; Linux x86_64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/65.0.3325.181 Safari/537.36
-    path: /@Marisa_kristi
+      Host: dkt9xnol9qmo.k67412042.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /stream/NV_CORE/83cadaa213c5
   xudp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_35|B004-260618
+  name: 🇺🇸US_38|B004-260618
   network: ws
   packet-encoding: xudp
   port: 443
@@ -955,27 +1185,8 @@ proxies:
         Gecko) Chrome/36.0.1985.125 Safari/537.36
     path: /
   xudp: true
-- client-fingerprint: firefox
-  name: 🇫🇮FI_1|GPT⁺-JP|B004-260618
-  network: ws
-  packet-encoding: xudp
-  port: 7443
-  server: 84.22.150.39
-  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
-  ws-opts:
-    headers:
-      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/40.0.2214.115 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_36|GPT-JP|B004-260618
+  name: 🇺🇸US_39|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 1916
@@ -995,7 +1206,7 @@ proxies:
   xudp: true
 - alpn:
   - http/1.1
-  name: 🇺🇸US_37|GPT⁺-JP|B004-260618
+  name: 🇺🇸US_40|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 443
@@ -1014,7 +1225,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_38|M003-260806
+  name: 🇺🇸US_41|GPT|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -1053,7 +1264,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: firefox
-  name: 🇺🇸US_39|GPT⁺-DE|M003-260806
+  name: 🇺🇸US_42|GPT⁺-US|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -1091,7 +1302,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_40|F003-260618
+  name: 🇺🇸US_43|F003-260618
   network: ws
   password: zhs000666
   port: 443
@@ -1106,8 +1317,67 @@ proxies:
       User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/67.0.3396.99 Safari/537.36
     path: /
+- client-fingerprint: edge
+  name: 🇺🇸US_44|GPT⁺-US|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 2087
+  server: 104.17.165.248
+  servername: vp21.cc.cd
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  ws-opts:
+    headers:
+      Host: vp21.cc.cd
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.7
+        (KHTML, like Gecko) Chrome/7.0.517.44 Safari/534.7
+    path: /
+  xudp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_41|GPT-US|M003-260806
+  name: 🇺🇸US_45|GPT⁺-SG|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.17.3.81
+  servername: nautica-cff.kloningstrife002.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  ws-opts:
+    headers:
+      Host: nautica-cff.kloningstrife002.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/65.0.3325.162 Safari/537.36
+    path: /47.74.254.191-8900
+  xudp: true
+- alpn:
+  - http/1.1
+  encryption: none
+  name: 🇺🇸US_46|GPT⁺-US|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 188.114.98.0
+  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/53.0.2785.143 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_47|GPT⁺-US|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -1126,8 +1396,27 @@ proxies:
     path: /?ed=2048fp=chromefp=chrome
   xudp: true
 - client-fingerprint: chrome
+  name: 🇺🇸US_48|GPT⁺-US|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 2096
+  server: 104.16.144.104
+  servername: ahmad99hoseini.pages.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: ahmad99hoseini.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/52.0.2743.116 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
   encryption: none
-  name: 🇯🇵JP_11|GPT⁺-JP|B004-260618
+  name: 🇯🇵JP_3|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 57554
@@ -1145,35 +1434,8 @@ proxies:
         like Gecko) Chrome/57.0.2987.133 Safari/537.36
     path: /@Marisa_kristi
   xudp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_9|GPT⁺-NL|A003-260618
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.47
-  sub_tag: A003-260618
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_10|GPT⁺-NL|B007-260618
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.194
-  sub_tag: B007-260618
-  type: ss
-  udp: true
 - client-fingerprint: chrome
-  name: 🇦🇺AU_4|GPT⁺-AU|A004-260618
-  network: tcp
-  password: UX82473651
-  port: 443
-  server: 87.121.33.206
-  skip-cert-verify: false
-  sni: inviting-serval.otter826.click
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_42|GPT⁺-US|B004-260618
+  name: 🇺🇸US_49|GPT⁺-US|B004-260618
   network: ws
   packet-encoding: xudp
   port: 443
@@ -1191,26 +1453,8 @@ proxies:
         Gecko) Chrome/34.0.1847.131 Safari/537.36
     path: /documents/sort/proxyip=ProxyIP.US.CMLiussss.net
   xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇪🇸ES_1|GPT⁺-ES|M003-260806
-  network: xhttp
-  packet-encoding: xudp
-  port: 443
-  server: es1.efv.me
-  servername: es1.efv.me
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  xhttp-opts:
-    host: es1.efv.me
-    mode: stream-one
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
-  xudp: true
 - client-fingerprint: firefox
-  name: 🇺🇸US_43|GPT⁺-US|M003-260806
+  name: 🇺🇸US_50|GPT⁺-US|M003-260806
   network: ws
   packet-encoding: xudp
   port: 2087
@@ -1229,31 +1473,10 @@ proxies:
     path: /new/comics
   xudp: true
 - alpn:
-  - h2
   - http/1.1
   client-fingerprint: chrome
   encryption: none
-  fingerprint: 67fa1e374feaeb232157317d6ace682475cb1a826e0cf8657151a254681aed62
-  name: ❓Other_1|B007-260618
-  network: xhttp
-  packet-encoding: xudp
-  port: 443
-  server: 94.241.172.107
-  servername: 94.241.172.107
-  sub_tag: B007-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  xhttp-opts:
-    mode: packet-up
-    path: /assets/nl02/
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇺🇸US_44|GPT⁺-DE|B007-260618
+  name: 🇺🇸US_51|GPT⁺-FI|B007-260618
   network: ws
   packet-encoding: xudp
   port: 443
@@ -1295,7 +1518,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 🇺🇸US_45|GPT⁺-NL|M003-260806
+  name: 🇺🇸US_52|GPT⁺-NL|M003-260806
   network: ws
   packet-encoding: xudp
   port: 2053
@@ -1334,51 +1557,71 @@ proxies:
         like Gecko) Chrome/70.0.3538.77 Safari/537.36
     path: /@Marisa_kristi
   xudp: true
-- client-fingerprint: chrome
-  name: 🇩🇪DE_2|B004-260618
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 164.92.228.56
-  skip-cert-verify: true
-  sni: 666-4sd.pages.dev
-  sub_tag: B004-260618
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T; wv) AppleWebKit/537.36
-        (KHTML, like Gecko) Version/4.0 Chrome/55.0.2883.91 Mobile Safari/537.36
-    path: /
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_11|GPT⁺-NL|B007-260618
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.62
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_4|GPT⁺-JP|B007-260618
+  password: '123456'
+  port: 5555
+  server: 8.209.236.2
   sub_tag: B007-260618
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: 🇬🇧GB_2|GPT-JP|B004-260618
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_5|GPT⁺-JP|M003-260806
+  password: '123456'
+  port: 5555
+  server: 8.216.15.55
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: 🇺🇸US_53|GPT⁺-US|B007-260618
+  password: shadowsocks
+  port: 443
+  server: 173.244.56.9
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- client-fingerprint: safari
+  encryption: none
+  name: 🇺🇸US_54|GPT⁺-DE|B004-260618
   network: ws
   packet-encoding: xudp
-  port: 52014
-  server: 57.129.130.34
-  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
+  port: 2096
+  server: 172.67.208.235
+  servername: courses.mftplus.qzz.io
   sub_tag: B004-260618
   tls: true
   type: vless
   udp: true
-  uuid: f93c8233-67ad-42d1-bcab-6e16fd9d4ae9
+  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
   ws-opts:
     headers:
-      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/60.0.3112.101 Safari/537.36
-    path: /@Marisa_kristifp=chrome
+      Host: courses.mftplus.qzz.io
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.106 Safari/537.36
+    path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
   xudp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_46|GPT⁺-ID|B004-260618
+  name: 🇺🇸US_55|GPT⁺-US|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 172.67.226.201
+  servername: dkt9xnol9qmo.k67412042.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: fa8bf33c-5684-499d-a793-83cadaa213c5
+  ws-opts:
+    headers:
+      Host: dkt9xnol9qmo.k67412042.workers.dev
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
+    path: /stream/NV_CORE/83cadaa213c5?ed
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_56|GPT⁺-ID|B004-260618
   network: ws
   packet-encoding: xudp
   port: 443
@@ -1397,55 +1640,47 @@ proxies:
     path: /118.151.222.66=17317
   xudp: true
 - client-fingerprint: chrome
-  name: 🇩🇪DE_3|GPT⁺-DE|M003-260806
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: 157.254.38.210
-  skip-cert-verify: true
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-- client-fingerprint: edge
-  name: 🇬🇧GB_3|GPT⁺-JP|B004-260618
+  encryption: none
+  name: 🇺🇸US_57|GPT⁺-US|B004-260618
   network: ws
   packet-encoding: xudp
-  port: 52014
-  server: 57.129.130.200
-  servername: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+  port: 2087
+  server: 104.19.59.172
+  servername: iok990.pages.dev
   sub_tag: B004-260618
   tls: true
   type: vless
   udp: true
-  uuid: b1ecd06b-a931-47a2-8f48-d1d133d2b4f3
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   ws-opts:
     headers:
-      Host: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/63.0.3239.132 Safari/537.36
-    path: /@Marisa_kristi
+      Host: iok990.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 🇫🇷FR_1|GPT⁺-JP|B004-260618
+  encryption: none
+  name: 🇺🇸US_58|B004-260618
   network: ws
   packet-encoding: xudp
-  port: 56879
-  server: 5.75.195.83
-  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+  port: 443
+  server: wangcai.cf.877774.xyz
+  servername: ex3r.qzz.io
   sub_tag: B004-260618
   tls: true
   type: vless
   udp: true
-  uuid: 8cf85f7e-7b77-4120-af63-1f9d8df59c87
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
   ws-opts:
     headers:
-      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/50.0.2661.102 Safari/537.36
-    path: /@Marisa_kristifp=chrome
+      Host: ex3r.qzz.io
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.101 Safari/537.36
+    path: /sg-orcl
   xudp: true
 - client-fingerprint: firefox
-  name: 🇸🇬SG_8|GPT-JP|B004-260618
+  name: 🇸🇬SG_8|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -1465,7 +1700,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇯🇵JP_12|GPT⁺-JP|B004-260618
+  name: 🇯🇵JP_6|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 57554
@@ -1483,8 +1718,16 @@ proxies:
         (KHTML, like Gecko) Chrome/43.0.2357.93 Mobile Safari/537.36
     path: /@Marisa_kristi
   xudp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_7|GPT⁺-JP|A004-260618
+  password: '123456'
+  port: 5555
+  server: 8.209.197.190
+  sub_tag: A004-260618
+  type: ss
+  udp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_47|M003-260806
+  name: 🇺🇸US_59|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -1504,7 +1747,7 @@ proxies:
     path: /api/wsfp=ios
   xudp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_48|GPT⁺-DE|M003-260806
+  name: 🇺🇸US_60|GPT⁺-DE|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -1522,10 +1765,29 @@ proxies:
         Gecko) Chrome/46.0.2490.80 Safari/537.36
     path: /
   xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_61|GPT⁺-US|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 2053
+  server: 8.39.125.207
+  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /
+  xudp: true
 - alpn:
   - http/1.1
   encryption: none
-  name: 🇺🇸US_49|GPT⁺-DE|B004-260618
+  name: 🇺🇸US_62|GPT⁺-DE|B004-260618
   network: ws
   packet-encoding: xudp
   port: 443
@@ -1543,27 +1805,8 @@ proxies:
         AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
     path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
   xudp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_50|M003-260806
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 188.114.97.3
-  servername: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: e7727c1e-c5a7-4810-b31a-2eeb22f95d6d
-  ws-opts:
-    headers:
-      Host: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J730GM Build/NRD90M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
-    path: /telegram+channel+:+@pandavpntc
-  xudp: true
 - client-fingerprint: edge
-  name: 🇸🇬SG_9|GPT-JP|B004-260618
+  name: 🇸🇬SG_9|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -1579,25 +1822,6 @@ proxies:
       Host: jr61rsc8fog5f.l6yr5b4ialxnf2ll2zcsgmlqf3u.workers.dev
       User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
         (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
-    path: /@Marisa_kristi
-  xudp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_51|GPT-JP|B004-260618
-  network: ws
-  packet-encoding: xudp
-  port: 1916
-  server: 172.105.241.119
-  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 25c8a7fb-ffff-4c6f-96be-8400822056aa
-  ws-opts:
-    headers:
-      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
@@ -1619,27 +1843,8 @@ proxies:
         Gecko) Chrome/48.0.2564.109 Safari/537.36
     path: /@Marisa_kristi
   xudp: true
-- client-fingerprint: firefox
-  name: 🇺🇸US_52|GPT⁺-DE|M003-260806
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 185.18.250.2
-  servername: worker3.cidayo573832.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: e7678bcb-be0c-4275-aa1d-6298324a003e
-  ws-opts:
-    headers:
-      Host: worker3.cidayo573832.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/54.0.2840.99 Safari/537.36
-    path: /ZSwEHuFy9lC7zgDp
-  xudp: true
 - client-fingerprint: chrome
-  name: ❓Other_2|M003-260806
+  name: 🇯🇵JP_8|GPT⁺-JP|M003-260806
   network: tcp
   password: F3NzMNuYnG7akU2mSlBY
   port: 8443
@@ -1648,45 +1853,6 @@ proxies:
   sub_tag: M003-260806
   type: trojan
   udp: true
-- alpn:
-  - http/1.1
-  name: 🇺🇸US_53|GPT-US|B004-260618
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 188.114.98.0
-  servername: vp10.pages.dev
-  sub_tag: B004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  ws-opts:
-    headers:
-      Host: vp10.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/63.0.3239.84 Safari/537.36
-    path: /
-  xudp: true
-- client-fingerprint: firefox
-  name: 🇺🇸US_54|GPT⁺-DE|M003-260806
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 154.197.64.252
-  servername: worker3.notoj58234.workers.dev
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 08038e90-7fe9-49c9-bbdc-b7044d6bd348
-  ws-opts:
-    headers:
-      Host: worker3.notoj58234.workers.dev
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/49.0.2623.112 Safari/537.36
-    path: /
-  xudp: true
 - client-fingerprint: firefox
   encryption: none
   name: 🇸🇬SG_11|GPT⁺-JP|B004-260618
@@ -1708,8 +1874,47 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: edge
+  name: 🇸🇬SG_12|GPT-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 20205
+  server: 185.220.68.226
+  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: f8a72094-baba-443c-883c-0955af2a15e2
+  ws-opts:
+    headers:
+      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: edge
   encryption: none
-  name: 🇸🇬SG_12|GPT⁺|B004-260618
+  name: 🇸🇬SG_13|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 627
+  server: 142.91.101.39
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: c6395e12-45a4-48db-9169-16264f6da764
+  ws-opts:
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/49.0.2623.87 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: edge
+  encryption: none
+  name: 🇸🇬SG_14|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -1728,7 +1933,27 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_13|GPT⁺-JP|B004-260618
+  encryption: none
+  name: 🇯🇵JP_9|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 26418
+  server: 154.31.112.237
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: afa079da-1d06-4e7b-8ec8-cc3488c6286c
+  ws-opts:
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/54.0.2840.99 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇸🇬SG_15|GPT⁺|B004-260618
   network: ws
   packet-encoding: xudp
   port: 20205
@@ -1746,8 +1971,54 @@ proxies:
         like Gecko) Chrome/60.0.3112.101 Safari/537.36
     path: /@Marisa_kristi
   xudp: true
+- client-fingerprint: chrome
+  name: 🇯🇵JP_10|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 26418
+  server: 154.31.112.237
+  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: f4e6e867-9380-4087-b223-8890ee4b00fc
+  ws-opts:
+    headers:
+      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/36.0.1985.143 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: ios
+  name: 🇸🇬SG_16|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 20205
+  server: 185.220.68.226
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: e52b1ce1-6c2a-4d56-b054-af16837823a6
+  ws-opts:
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; Redmi 4A Build/MMB29M; wv) AppleWebKit/537.36
+        (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_11|GPT-JP|B007-260618
+  password: '123456'
+  port: 5555
+  server: 47.245.40.193
+  sub_tag: B007-260618
+  type: ss
+  udp: true
 - client-fingerprint: firefox
-  name: 🇸🇬SG_14|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_17|GPT⁺|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -1766,7 +2037,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_13|GPT⁺-JP|B004-260618
+  name: 🇯🇵JP_12|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 57554
@@ -1786,7 +2057,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇯🇵JP_14|GPT⁺-JP|M003-260806
+  name: 🇯🇵JP_13|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 26418
@@ -1805,7 +2076,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: edge
-  name: 🇸🇬SG_15|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_18|GPT-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 20205
@@ -1823,9 +2094,28 @@ proxies:
         Gecko) Chrome/41.0.2272.76 Safari/537.36
     path: /@Marisa_kristi
   xudp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_14|GPT⁺-JP|B007-260618
+  password: 3eOFeNssde7PYYMv
+  port: 80
+  server: 84.247.155.196
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 🇸🇬SG_19|GPT⁺-SG|A004-260618
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: 45.135.228.80
+  skip-cert-verify: true
+  sni: faithful-lemming.otter826.click
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇯🇵JP_15|GPT⁺-JP|M003-260806
+  name: 🇯🇵JP_15|GPT-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 26418
@@ -1844,7 +2134,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇭🇰HK_3|M003-260806
+  name: 🇭🇰HK_2|M003-260806
   network: tcp
   password: UX82473651
   port: 443
@@ -1855,7 +2145,7 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_16|GPT⁺-JP|B004-260618
+  name: 🇯🇵JP_16|GPT-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 26418
@@ -1894,7 +2184,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: firefox
-  name: 🇸🇬SG_16|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_20|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -1913,7 +2203,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: edge
-  name: 🇸🇬SG_17|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_21|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -1931,9 +2221,47 @@ proxies:
         (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.116 Mobile Safari/537.36
     path: /@Marisa_kristi
   xudp: true
+- client-fingerprint: edge
+  name: 🇸🇬SG_22|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 627
+  server: 142.91.101.39
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d42f796-c58d-4564-b6f9-66b7b218985d
+  ws-opts:
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/39.0.2171.95 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇯🇵JP_18|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 4798
+  server: 107.191.53.86
+  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: f4053878-7905-4a41-9efa-3c55b954e569
+  ws-opts:
+    headers:
+      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/31.0.1650.57 Safari/537.36
+    path: /@Marisa_kristifp=chrome
+  xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇯🇵JP_18|GPT⁺-JP|F003-260618
+  name: 🇯🇵JP_19|GPT⁺-JP|F003-260618
   network: ws
   packet-encoding: xudp
   port: 26418
@@ -1952,7 +2280,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_19|GPT⁺-JP|M003-260806
+  name: 🇯🇵JP_20|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 26418
@@ -1971,7 +2299,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇭🇰HK_4|GPT⁺-SG|B004-260618
+  name: 🇭🇰HK_3|GPT⁺-SG|B004-260618
   network: ws
   packet-encoding: xudp
   port: 443
@@ -1990,7 +2318,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_20|GPT⁺-JP|B004-260618
+  name: 🇯🇵JP_21|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 4798
@@ -2009,7 +2337,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: firefox
-  name: 🇸🇬SG_18|GPT⁺-JP|M003-260806
+  name: 🇸🇬SG_23|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2028,7 +2356,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_21|GPT⁺-JP|B004-260618
+  name: 🇯🇵JP_22|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 4798
@@ -2047,7 +2375,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_22|GPT⁺-JP|B004-260618
+  name: 🇯🇵JP_23|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 4798
@@ -2067,7 +2395,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇯🇵JP_23|GPT⁺-JP|B004-260618
+  name: 🇯🇵JP_24|GPT⁺|B004-260618
   network: ws
   packet-encoding: xudp
   port: 26418
@@ -2086,7 +2414,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: firefox
-  name: 🇸🇬SG_19|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_24|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 20205
@@ -2105,7 +2433,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_24|GPT-JP|M003-260806
+  name: 🇯🇵JP_25|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 4798
@@ -2124,7 +2452,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: edge
-  name: 🇸🇬SG_20|GPT⁺|M003-260806
+  name: 🇸🇬SG_25|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2143,7 +2471,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇭🇰HK_5|GPT⁺-SG|M003-260806
+  name: 🇭🇰HK_4|GPT⁺-SG|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2162,7 +2490,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: edge
-  name: 🇸🇬SG_21|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_26|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2181,7 +2509,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_22|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_27|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2200,7 +2528,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: firefox
-  name: 🇯🇵JP_25|GPT⁺-JP|M003-260806
+  name: 🇯🇵JP_26|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2220,7 +2548,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇸🇬SG_23|GPT⁺-JP|M003-260806
+  name: 🇸🇬SG_28|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2239,7 +2567,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_26|GPT⁺-JP|B004-260618
+  name: 🇯🇵JP_27|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 26418
@@ -2258,7 +2586,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: edge
-  name: 🇸🇬SG_24|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_29|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 20205
@@ -2277,7 +2605,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_27|GPT⁺-JP|B004-260618
+  name: 🇯🇵JP_28|GPT-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 4798
@@ -2296,7 +2624,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: firefox
-  name: 🇸🇬SG_25|GPT⁺|M003-260806
+  name: 🇸🇬SG_30|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2315,7 +2643,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_28|GPT⁺-JP|M003-260806
+  name: 🇯🇵JP_29|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 4798
@@ -2334,7 +2662,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: firefox
-  name: 🇸🇬SG_26|GPT⁺-JP|M003-260806
+  name: 🇸🇬SG_31|GPT⁺|M003-260806
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2353,7 +2681,27 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_29|GPT⁺-JP|B004-260618
+  encryption: none
+  name: 🇸🇬SG_32|GPT⁺-JP|M003-260806
+  network: ws
+  packet-encoding: xudp
+  port: 627
+  server: 142.91.101.39
+  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 00d53ab7-f82c-42ad-9f95-5df071e8448f
+  ws-opts:
+    headers:
+      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; vivo 1603 Build/MMB29M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇯🇵JP_30|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 26418
@@ -2383,7 +2731,7 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_27|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_33|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2402,7 +2750,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_28|GPT⁺|B004-260618
+  name: 🇸🇬SG_34|GPT-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2421,7 +2769,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_30|GPT⁺-JP|B004-260618
+  name: 🇯🇵JP_31|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 57554
@@ -2440,7 +2788,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: firefox
-  name: 🇯🇵JP_31|GPT⁺-JP|M003-260806
+  name: 🇯🇵JP_32|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2460,7 +2808,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇸🇬SG_29|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_35|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 20205
@@ -2479,7 +2827,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: firefox
-  name: 🇸🇬SG_30|GPT⁺-JP|M003-260806
+  name: 🇸🇬SG_36|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2498,7 +2846,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_31|GPT⁺-JP|A004-260618
+  name: 🇸🇬SG_37|GPT⁺-JP|A004-260618
   network: ws
   packet-encoding: xudp
   port: 20205
@@ -2517,7 +2865,7 @@ proxies:
     path: /@Marisa_kristifp=ios
   xudp: true
 - client-fingerprint: firefox
-  name: 🇸🇬SG_32|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_38|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2537,7 +2885,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇯🇵JP_32|GPT⁺-JP|M003-260806
+  name: 🇯🇵JP_33|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 57554
@@ -2556,18 +2904,27 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_33|GPT⁺-SG|M003-260806
-  network: tcp
-  password: sshs8_6481354771
-  port: 2087
-  server: 86.38.247.109
-  skip-cert-verify: true
-  sni: ul-singapore1.09vpn.com
-  sub_tag: M003-260806
-  type: trojan
+  name: 🇯🇵JP_34|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 26418
+  server: 154.31.112.237
+  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
   udp: true
+  uuid: d2535b77-609e-4482-a163-17b915d17150
+  ws-opts:
+    headers:
+      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; CAM-L21 Build/HUAWEICAM-L21; wv)
+        AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/62.0.3202.84 Mobile
+        Safari/537.36
+    path: /@Marisa_kristifp=chrome
+  xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_33|GPT⁺-JP|M003-260806
+  name: 🇯🇵JP_35|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 57554
@@ -2585,8 +2942,39 @@ proxies:
         like Gecko) Chrome/66.0.3359.117 Safari/537.36
     path: /@Marisa_kristi
   xudp: true
+- client-fingerprint: chrome
+  name: 🇯🇵JP_36|GPT⁺-JP|A004-260618
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: 94.177.131.173
+  skip-cert-verify: true
+  sni: logical-kodiak.otter826.click
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- client-fingerprint: ios
+  encryption: none
+  name: 🇸🇬SG_39|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 627
+  server: 142.91.101.39
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 796a9d06-1dca-4729-88cb-7c3e36153e84
+  ws-opts:
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.113 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
 - client-fingerprint: edge
-  name: 🇸🇬SG_34|GPT⁺|B004-260618
+  name: 🇸🇬SG_40|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2605,7 +2993,26 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_34|GPT⁺-JP|B004-260618
+  name: 🇯🇵JP_37|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 26418
+  server: 154.31.112.237
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: c6132790-8a67-42e7-94fc-7a3fe651bb04
+  ws-opts:
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/50.0.2661.102 Safari/537.36
+    path: /@Marisa_kristifp=chrome
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇯🇵JP_38|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 26418
@@ -2625,7 +3032,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇯🇵JP_35|GPT⁺-JP|B004-260618
+  name: 🇯🇵JP_39|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 26418
@@ -2645,7 +3052,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇸🇬SG_35|GPT⁺|B004-260618
+  name: 🇸🇬SG_41|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2664,7 +3071,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: firefox
-  name: 🇸🇬SG_36|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_42|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2684,7 +3091,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇯🇵JP_36|GPT⁺|B004-260618
+  name: 🇯🇵JP_40|GPT⁺|B004-260618
   network: ws
   packet-encoding: xudp
   port: 57554
@@ -2704,7 +3111,27 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 🇯🇵JP_37|GPT-JP|B004-260618
+  name: 🇯🇵JP_41|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 4798
+  server: 107.191.53.86
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 00035862-2ff2-40f3-a6c8-77cb84c2bb42
+  ws-opts:
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇯🇵JP_42|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 26418
@@ -2722,7 +3149,7 @@ proxies:
         like Gecko) Chrome/62.0.3202.94 Safari/537.36
     path: /@Marisa_kristi
   xudp: true
-- name: ❓Other_3
+- name: 🇹🇼TW_2|GPT⁺-TW
   password: 2902c46c8493
   port: 443
   server: er8u54dh.df6h451rh.xin
@@ -2731,7 +3158,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼TW_2|GPT⁺-TW
+  name: 🇹🇼TW_3|GPT⁺-TW
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -2740,7 +3167,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇭🇰HK_6|GPT⁺-TW
+  name: 🇭🇰HK_5|GPT⁺-TW
   password: 2902c46c8493
   port: 443
   server: 56481.df6h451rh.xin
@@ -2749,7 +3176,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: firefox
-  name: 🇸🇬SG_37|GPT⁺-JP|M003-260806
+  name: 🇸🇬SG_43|GPT⁺|M003-260806
   network: ws
   packet-encoding: xudp
   port: 8441
@@ -2768,7 +3195,26 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_38|GPT-JP|M003-260806
+  name: 🇸🇬SG_44|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 8441
+  server: 45.77.241.190
+  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 208250f3-2dd1-4421-87d4-5e8691fd7b15
+  ws-opts:
+    headers:
+      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/57.0.2987.133 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇸🇬SG_45|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 8441
@@ -2786,8 +3232,16 @@ proxies:
         like Gecko) Chrome/45.0.2454.93 Safari/537.36
     path: /@Marisa_kristi
   xudp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_43|GPT⁺-JP|B007-260618
+  password: 3eOFeNssde7PYYMv
+  port: 443
+  server: 84.247.155.196
+  sub_tag: B007-260618
+  type: ss
+  udp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_39|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_46|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 8441
@@ -2807,7 +3261,7 @@ proxies:
   xudp: true
 - client-fingerprint: safari
   encryption: none
-  name: 🇸🇬SG_40|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_47|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 8441
@@ -2826,7 +3280,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: edge
-  name: 🇸🇬SG_41|GPT⁺-JP|M003-260806
+  name: 🇸🇬SG_48|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2846,7 +3300,7 @@ proxies:
   xudp: true
 - client-fingerprint: firefox
   encryption: none
-  name: 🇸🇬SG_42|GPT⁺|B004-260618
+  name: 🇸🇬SG_49|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 8441
@@ -2864,8 +3318,27 @@ proxies:
         (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
     path: /@Marisa_kristi
   xudp: true
+- client-fingerprint: ios
+  name: 🇸🇬SG_50|GPT⁺|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 8441
+  server: 45.77.241.190
+  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 095e81b0-8e36-441d-974e-2230cfd16c5a
+  ws-opts:
+    headers:
+      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.0; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/46.0.2490.80 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
 - client-fingerprint: firefox
-  name: 🇸🇬SG_43|GPT⁺-JP|M003-260806
+  name: 🇸🇬SG_51|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 8441
@@ -2885,7 +3358,7 @@ proxies:
   xudp: true
 - client-fingerprint: firefox
   encryption: none
-  name: 🇸🇬SG_44|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_52|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 8441
@@ -2904,7 +3377,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_45|GPT⁺-JP|M003-260806
+  name: 🇸🇬SG_53|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 8441
@@ -2923,7 +3396,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_46|GPT⁺-JP|B004-260618
+  name: 🇸🇬SG_54|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 627
@@ -2942,7 +3415,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇹🇼TW_3|GPT⁺|B004-260618
+  name: 🇹🇼TW_4|GPT⁺-DE|B004-260618
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2960,8 +3433,27 @@ proxies:
         Chrome/41.0.2228.0 Safari/537.36
     path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome
   xudp: true
+- client-fingerprint: edge
+  name: 🇸🇬SG_55|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 20205
+  server: 185.220.68.226
+  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 90aa3867-3573-4770-8701-6c3ee8e7f55d
+  ws-opts:
+    headers:
+      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/69.0.3497.100 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_47|GPT⁺-JP|M003-260806
+  name: 🇸🇬SG_56|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 8441
@@ -2980,7 +3472,46 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_48|GPT-JP|B004-260618
+  encryption: none
+  name: 🇸🇬SG_57|GPT⁺-SG|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 8443
+  server: 158.178.230.113
+  servername: tvvtvtv.pages.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: tvvtvtv.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.63 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: firefox
+  name: 🇸🇬SG_58|GPT⁺-JP|B004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 8441
+  server: 45.77.241.190
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: a98b19c3-8b40-4326-a174-60f6c71c59d8
+  ws-opts:
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/67.0.3396.99 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇸🇬SG_59|GPT-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 8441
@@ -2999,7 +3530,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: ios
-  name: 🇸🇬SG_49|GPT-JP|B004-260618
+  name: 🇸🇬SG_60|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 8441
@@ -3018,7 +3549,26 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_50|GPT⁺-JP|M003-260806
+  name: 🇭🇰HK_6|M003-260806
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 149.104.5.141
+  servername: byyzz.pages.dev
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
+  ws-opts:
+    headers:
+      Host: byyzz.pages.dev
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/41.0.2272.89 Safari/537.36
+    path: /?proxyip=proxyip.oracle.cmliussss.netfp=chrome
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇸🇬SG_61|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 8441
@@ -3037,7 +3587,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_38|GPT⁺-JP|B004-260618
+  name: 🇯🇵JP_44|GPT⁺-JP|B004-260618
   network: ws
   packet-encoding: xudp
   port: 4798
@@ -3056,7 +3606,7 @@ proxies:
     path: /@Marisa_kristifp=chrome
   xudp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG_51|GPT-JP|M003-260806
+  name: 🇸🇬SG_62|GPT⁺-JP|M003-260806
   network: ws
   packet-encoding: xudp
   port: 8441
@@ -3074,40 +3624,60 @@ proxies:
         (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile Safari/537.36
     path: /@Marisa_kristi
   xudp: true
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: ios
+  name: 🇸🇬SG_63|GPT-US
+  network: ws
+  port: 443
+  server: 209.97.175.102
+  servername: 1.proxy2.us.ci.
+  skip-cert-verify: false
+  sni: 1.proxy2.us.ci.
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  ws-opts:
+    headers:
+      Host: 1.proxy2.us.ci.
+    path: /?ed=2560
 proxy-groups:
 - name: 🤖AI组
   type: url-test
   proxies:
-  - 🇯🇵JP_2|GPT
-  - 🇯🇵JP_3|GPT⁺-JP
-  - 🇯🇵JP_5|GPT⁺-JP
-  - 🇯🇵JP_6|GPT⁺-JP
-  - 🇯🇵JP_7|GPT⁺-JP
-  - 🇯🇵JP_8|GPT⁺-JP
-  - 🇯🇵JP_9|GPT⁺-JP
-  - 🇯🇵JP_10|GPT⁺-JP
-  - 🇺🇸US_36|GPT-JP|B004-260618
-  - 🇯🇵JP_11|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_1|GPT⁺-JP
+  - 🇯🇵JP_2|GPT⁺-JP|B007-260618
+  - 🇺🇸US_30|GPT⁺-JP|M003-260806
+  - 🇺🇸US_39|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_3|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_4|GPT⁺-JP|B007-260618
+  - 🇯🇵JP_5|GPT⁺-JP|M003-260806
+  - 🇯🇵JP_6|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_7|GPT⁺-JP|A004-260618
+  - 🇯🇵JP_8|GPT⁺-JP|M003-260806
+  - 🇯🇵JP_9|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_10|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_11|GPT-JP|B007-260618
   - 🇯🇵JP_12|GPT⁺-JP|B004-260618
-  - 🇺🇸US_51|GPT-JP|B004-260618
-  - 🇯🇵JP_13|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_14|GPT⁺-JP|M003-260806
-  - 🇯🇵JP_15|GPT⁺-JP|M003-260806
-  - 🇯🇵JP_16|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_13|GPT⁺-JP|M003-260806
+  - 🇯🇵JP_14|GPT⁺-JP|B007-260618
+  - 🇯🇵JP_15|GPT-JP|M003-260806
+  - 🇯🇵JP_16|GPT-JP|B004-260618
   - 🇯🇵JP_17|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_18|GPT⁺-JP|F003-260618
-  - 🇯🇵JP_19|GPT⁺-JP|M003-260806
-  - 🇯🇵JP_20|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_18|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_19|GPT⁺-JP|F003-260618
+  - 🇯🇵JP_20|GPT⁺-JP|M003-260806
   - 🇯🇵JP_21|GPT⁺-JP|B004-260618
   - 🇯🇵JP_22|GPT⁺-JP|B004-260618
   - 🇯🇵JP_23|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_24|GPT-JP|M003-260806
-  - 🇯🇵JP_26|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_24|GPT⁺|B004-260618
+  - 🇯🇵JP_25|GPT⁺-JP|M003-260806
   - 🇯🇵JP_27|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_28|GPT⁺-JP|M003-260806
-  - 🇯🇵JP_29|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_30|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_31|GPT⁺-JP|M003-260806
+  - 🇯🇵JP_28|GPT-JP|B004-260618
+  - 🇯🇵JP_29|GPT⁺-JP|M003-260806
   url: https://www.gstatic.com/generate_204
   interval: 600
   tolerance: 150
@@ -3115,56 +3685,56 @@ proxy-groups:
 - name: 📺视频组
   type: url-test
   proxies:
-  - 🇯🇵JP_1|GPT⁺-JP
-  - 🇯🇵JP_2|GPT
-  - 🇯🇵JP_3|GPT⁺-JP
-  - 🇯🇵JP_4|GPT⁺-JP
-  - 🇺🇸US_1|GPT-US
+  - 🇩🇪DE_1|GPT⁺-DE
+  - 🇩🇪DE_2|GPT⁺-DE
+  - 🇮🇹IT_1|GPT⁺-IT
+  - 🇩🇪DE_3|GPT⁺-DE
+  - 🇮🇹IT_2|GPT⁺-IT
+  - 🇩🇪DE_4|GPT⁺-DE
+  - 🇪🇸ES_1|GPT⁺-ES
+  - 🇮🇹IT_3|GPT⁺-IT
+  - 🇮🇹IT_4|GPT⁺-IT
+  - 🇮🇹IT_5|GPT⁺-IT
+  - 🇳🇱NL_1
+  - 🇪🇸ES_2|GPT⁺-ES
+  - 🇺🇸US_1|GPT⁺-US
   - 🇺🇸US_2|GPT⁺-US
   - 🇺🇸US_3|GPT⁺-US
   - 🇺🇸US_4|GPT⁺-US
+  - ❓Other_1|GPT
   - 🇺🇸US_5|GPT⁺-US
-  - 🇯🇵JP_5|GPT⁺-JP
-  - 🇯🇵JP_6|GPT⁺-JP
-  - 🇨🇦CA_1|GPT⁺-CA
-  - 🇺🇸US_6|GPT⁺-US
-  - 🇯🇵JP_7|GPT⁺-JP
-  - 🇯🇵JP_8|GPT⁺-JP
-  - 🇺🇸US_7|GPT⁺-US
-  - 🇯🇵JP_9|GPT⁺-JP
-  - 🇦🇺AU_1|GPT⁺-AU
-  - 🇺🇸US_8|GPT⁺-US
-  - 🇺🇸US_9|GPT⁺-US
-  - 🇿🇦ZA_1|GPT⁺-ZA
-  - 🇸🇬SG_1|GPT⁺-SG
-  - 🇦🇺AU_2|GPT⁺-AU
-  - 🇺🇸US_10|GPT⁺-US
-  - 🇦🇹AT_1|GPT⁺-AT
-  - 🇺🇸US_11|GPT⁺-US
-  - 🇺🇸US_12|GPT⁺-US
-  - 🇺🇸US_13|GPT⁺-US
-  - 🇺🇸US_14|GPT⁺-US
-  - 🇨🇦CA_2|GPT⁺-CA
-  - 🇨🇦CA_3|GPT⁺-CA
-  - 🇸🇬SG_2|GPT⁺-SG
-  - 🇨🇦CA_4|GPT⁺-CA
-  - 🇨🇦CA_5|GPT⁺-CA
-  - 🇸🇬SG_3|GPT⁺-SG
-  - 🇦🇺AU_3|GPT⁺-AU
-  - 🇨🇦CA_6|GPT⁺-CA
-  - 🇺🇸US_15|GPT⁺-US
-  - 🇺🇸US_16|GPT⁺-US
-  - 🇺🇸US_17|GPT⁺-US
-  - 🇳🇱NL_1|GPT⁺-NL
-  - 🇳🇱NL_2|GPT⁺-NL
-  - 🇯🇵JP_10|GPT⁺-JP
-  - 🇭🇰HK_1|GPT-TW
+  - 🇯🇵JP_1|GPT⁺-JP
   - 🇵🇱PL_1|GPT⁺-PL
+  - 🇳🇱NL_2|GPT⁺-NL
+  - 🇨🇦CA_1|GPT⁺-CA
   - 🇳🇱NL_3|GPT⁺-NL
-  - 🇺🇸US_18
-  - 🇺🇸US_19|GPT⁺-US|M003-260806
+  - 🇺🇸US_6
+  - 🇺🇸US_7|GPT⁺-US
+  - 🇰🇷KR_1|GPT⁺-US
+  - 🇮🇹IT_6|GPT⁺-US
+  - 🇺🇸US_8|GPT⁺-US
+  - 🇺🇸US_9|GPT⁺-SG
+  - 🇺🇸US_10|GPT⁺-US
+  - 🇺🇸US_11|GPT⁺
+  - 🇺🇸US_12
+  - 🇺🇸US_13|GPT⁺-DE
+  - 🇩🇪DE_5|GPT⁺-DE
+  - 🇩🇪DE_6|GPT⁺-NL
+  - 🇺🇸US_14|GPT⁺-DE
+  - 🇯🇵JP_2|GPT⁺-JP|B007-260618
+  - 🇺🇸US_15|GPT⁺-US|M003-260806
+  - 🇩🇪DE_7|M003-260806
+  - 🇨🇭CH_1|GPT⁺-CH|M003-260806
+  - 🇸🇬SG_1|GPT⁺-JP|B004-260618
+  - 🇺🇸US_16|GPT⁺-DE|M003-260806
+  - 🇺🇸US_17|GPT⁺-US|B004-260618
+  - 🇺🇸US_18|GPT⁺-US|A004-260618
+  - 🇺🇸US_19|GPT⁺-DE|M003-260806
   - 🇺🇸US_20|GPT⁺-DE|M003-260806
-  - 🇺🇸US_21|GPT⁺-US|A004-260618
+  - 🇺🇸US_21|GPT⁺-DE|M003-260806
+  - 🇺🇸US_22|GPT⁺-US|M003-260806
+  - 🇳🇱NL_4|GPT⁺-NL|A003-260618
+  - 🇺🇸US_23|GPT⁺-DE|B006-260618
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
@@ -3176,247 +3746,268 @@ proxy-groups:
   - 📺视频组
   - ♻️兜底
   - DIRECT
-  - 🇯🇵JP_1|GPT⁺-JP
-  - 🇯🇵JP_2|GPT
-  - 🇯🇵JP_3|GPT⁺-JP
-  - 🇯🇵JP_4|GPT⁺-JP
-  - 🇺🇸US_1|GPT-US
+  - 🇩🇪DE_1|GPT⁺-DE
+  - 🇩🇪DE_2|GPT⁺-DE
+  - 🇮🇹IT_1|GPT⁺-IT
+  - 🇩🇪DE_3|GPT⁺-DE
+  - 🇮🇹IT_2|GPT⁺-IT
+  - 🇩🇪DE_4|GPT⁺-DE
+  - 🇪🇸ES_1|GPT⁺-ES
+  - 🇮🇹IT_3|GPT⁺-IT
+  - 🇮🇹IT_4|GPT⁺-IT
+  - 🇮🇹IT_5|GPT⁺-IT
+  - 🇳🇱NL_1
+  - 🇪🇸ES_2|GPT⁺-ES
+  - 🇺🇸US_1|GPT⁺-US
   - 🇺🇸US_2|GPT⁺-US
   - 🇺🇸US_3|GPT⁺-US
   - 🇺🇸US_4|GPT⁺-US
+  - ❓Other_1|GPT
   - 🇺🇸US_5|GPT⁺-US
-  - 🇯🇵JP_5|GPT⁺-JP
-  - 🇯🇵JP_6|GPT⁺-JP
-  - 🇨🇦CA_1|GPT⁺-CA
-  - 🇺🇸US_6|GPT⁺-US
-  - 🇯🇵JP_7|GPT⁺-JP
-  - 🇯🇵JP_8|GPT⁺-JP
-  - 🇺🇸US_7|GPT⁺-US
-  - 🇯🇵JP_9|GPT⁺-JP
-  - 🇦🇺AU_1|GPT⁺-AU
-  - 🇺🇸US_8|GPT⁺-US
-  - 🇺🇸US_9|GPT⁺-US
-  - 🇿🇦ZA_1|GPT⁺-ZA
-  - 🇸🇬SG_1|GPT⁺-SG
-  - 🇦🇺AU_2|GPT⁺-AU
-  - 🇺🇸US_10|GPT⁺-US
-  - 🇦🇹AT_1|GPT⁺-AT
-  - 🇺🇸US_11|GPT⁺-US
-  - 🇺🇸US_12|GPT⁺-US
-  - 🇺🇸US_13|GPT⁺-US
-  - 🇺🇸US_14|GPT⁺-US
-  - 🇨🇦CA_2|GPT⁺-CA
-  - 🇨🇦CA_3|GPT⁺-CA
-  - 🇸🇬SG_2|GPT⁺-SG
-  - 🇨🇦CA_4|GPT⁺-CA
-  - 🇨🇦CA_5|GPT⁺-CA
-  - 🇸🇬SG_3|GPT⁺-SG
-  - 🇦🇺AU_3|GPT⁺-AU
-  - 🇨🇦CA_6|GPT⁺-CA
-  - 🇺🇸US_15|GPT⁺-US
-  - 🇺🇸US_16|GPT⁺-US
-  - 🇺🇸US_17|GPT⁺-US
-  - 🇳🇱NL_1|GPT⁺-NL
-  - 🇳🇱NL_2|GPT⁺-NL
-  - 🇯🇵JP_10|GPT⁺-JP
-  - 🇭🇰HK_1|GPT-TW
+  - 🇯🇵JP_1|GPT⁺-JP
   - 🇵🇱PL_1|GPT⁺-PL
+  - 🇳🇱NL_2|GPT⁺-NL
+  - 🇨🇦CA_1|GPT⁺-CA
   - 🇳🇱NL_3|GPT⁺-NL
-  - 🇺🇸US_18
-  - 🇺🇸US_19|GPT⁺-US|M003-260806
+  - 🇺🇸US_6
+  - 🇺🇸US_7|GPT⁺-US
+  - 🇰🇷KR_1|GPT⁺-US
+  - 🇮🇹IT_6|GPT⁺-US
+  - 🇺🇸US_8|GPT⁺-US
+  - 🇺🇸US_9|GPT⁺-SG
+  - 🇺🇸US_10|GPT⁺-US
+  - 🇺🇸US_11|GPT⁺
+  - 🇺🇸US_12
+  - 🇺🇸US_13|GPT⁺-DE
+  - 🇩🇪DE_5|GPT⁺-DE
+  - 🇩🇪DE_6|GPT⁺-NL
+  - 🇺🇸US_14|GPT⁺-DE
+  - 🇯🇵JP_2|GPT⁺-JP|B007-260618
+  - 🇺🇸US_15|GPT⁺-US|M003-260806
+  - 🇩🇪DE_7|M003-260806
+  - 🇨🇭CH_1|GPT⁺-CH|M003-260806
+  - 🇸🇬SG_1|GPT⁺-JP|B004-260618
+  - 🇺🇸US_16|GPT⁺-DE|M003-260806
+  - 🇺🇸US_17|GPT⁺-US|B004-260618
+  - 🇺🇸US_18|GPT⁺-US|A004-260618
+  - 🇺🇸US_19|GPT⁺-DE|M003-260806
   - 🇺🇸US_20|GPT⁺-DE|M003-260806
-  - 🇺🇸US_21|GPT⁺-US|A004-260618
-  - 🇺🇸US_22|GPT⁺-DE|M003-260806
-  - 🇺🇸US_23|GPT⁺-DE|M003-260806
-  - 🇺🇸US_24|GPT⁺-DE|M003-260806
+  - 🇺🇸US_21|GPT⁺-DE|M003-260806
+  - 🇺🇸US_22|GPT⁺-US|M003-260806
   - 🇳🇱NL_4|GPT⁺-NL|A003-260618
-  - 🇺🇸US_25|GPT⁺-DE|B006-260618
-  - 🇺🇸US_26|GPT⁺-CA|M003-260806
+  - 🇺🇸US_23|GPT⁺-DE|B006-260618
+  - 🇺🇸US_24|GPT⁺-US|M003-260806
   - 🇳🇱NL_5|GPT⁺-NL|B006-260618
+  - 🇺🇸US_25|GPT⁺-DE|M003-260806
+  - 🇺🇸US_26|GPT-DE|B004-260618
   - 🇺🇸US_27|GPT⁺-DE|M003-260806
-  - 🇺🇸US_28|B004-260618
-  - 🇺🇸US_29|GPT⁺-DE|M003-260806
+  - 🇺🇸US_28|GPT⁺-US|M003-260806
   - 🇳🇱NL_6|GPT⁺-NL
-  - 🇺🇸US_30|GPT⁺|M003-260806
-  - 🇺🇸US_31|GPT⁺|B004-260618
+  - 🇸🇬SG_2|GPT⁺-JP|B004-260618
+  - 🇩🇪DE_8|GPT⁺-DE|R002-260618
+  - 🇺🇸US_29|GPT⁺-US|M003-260806
+  - 🇺🇸US_30|GPT⁺-JP|M003-260806
+  - 🇺🇸US_31|GPT⁺-DE|B004-260618
+  - 🇺🇸US_32|GPT⁺-DE|M003-260806
   - 🇳🇱NL_7|GPT⁺-NL|A004-260618
-  - 🇭🇰HK_2|A004-260618
-  - 🇩🇪DE_1|GPT⁺-JP|B004-260618
+  - 🇭🇰HK_1|A004-260618
+  - 🇸🇬SG_3|GPT⁺-SG|M003-260806
+  - 🇩🇪DE_9|GPT⁺-JP|B004-260618
   - 🇳🇱NL_8|GPT⁺-NL|B007-260618
-  - 🇺🇸US_32|GPT⁺-DE|B007-260618
-  - 🇺🇸US_33|GPT⁺-DE|M003-260806
-  - 🇺🇸US_34|GPT-US|M003-260806
-  - 🇬🇧GB_1|GPT|B004-260618
-  - 🇺🇸US_35|B004-260618
-  - 🇫🇮FI_1|GPT⁺-JP|B004-260618
-  - 🇺🇸US_36|GPT-JP|B004-260618
-  - 🇺🇸US_37|GPT⁺-JP|B004-260618
-  - 🇺🇸US_38|M003-260806
+  - 🇺🇸US_33|GPT⁺-DE|B007-260618
+  - 🇺🇸US_34|GPT⁺-DE|M003-260806
+  - 🇺🇸US_35|GPT⁺-US|A004-260618
+  - 🇺🇸US_36|GPT⁺-US|M003-260806
+  - 🇺🇸US_37|GPT⁺-US|M003-260806
+  - 🇺🇸US_38|B004-260618
+  - 🇺🇸US_39|GPT⁺-JP|B004-260618
+  - 🇺🇸US_40|GPT⁺-JP|B004-260618
+  - 🇺🇸US_41|GPT|M003-260806
   - 🇸🇬SG_4|GPT⁺-JP|B004-260618
-  - 🇺🇸US_39|GPT⁺-DE|M003-260806
+  - 🇺🇸US_42|GPT⁺-US|M003-260806
   - 🇸🇬SG_5|GPT⁺-JP|B004-260618
-  - 🇺🇸US_40|F003-260618
-  - 🇺🇸US_41|GPT-US|M003-260806
-  - 🇯🇵JP_11|GPT⁺-JP|B004-260618
-  - 🇳🇱NL_9|GPT⁺-NL|A003-260618
-  - 🇳🇱NL_10|GPT⁺-NL|B007-260618
-  - 🇦🇺AU_4|GPT⁺-AU|A004-260618
-  - 🇺🇸US_42|GPT⁺-US|B004-260618
-  - 🇪🇸ES_1|GPT⁺-ES|M003-260806
-  - 🇺🇸US_43|GPT⁺-US|M003-260806
-  - ❓Other_1|B007-260618
-  - 🇺🇸US_44|GPT⁺-DE|B007-260618
+  - 🇺🇸US_43|F003-260618
+  - 🇺🇸US_44|GPT⁺-US|B004-260618
+  - 🇺🇸US_45|GPT⁺-SG|B004-260618
+  - 🇺🇸US_46|GPT⁺-US|B004-260618
+  - 🇺🇸US_47|GPT⁺-US|M003-260806
+  - 🇺🇸US_48|GPT⁺-US|B004-260618
+  - 🇯🇵JP_3|GPT⁺-JP|B004-260618
+  - 🇺🇸US_49|GPT⁺-US|B004-260618
+  - 🇺🇸US_50|GPT⁺-US|M003-260806
+  - 🇺🇸US_51|GPT⁺-FI|B007-260618
   - 🇸🇬SG_6|GPT⁺-JP|B004-260618
-  - 🇺🇸US_45|GPT⁺-NL|M003-260806
+  - 🇺🇸US_52|GPT⁺-NL|M003-260806
   - 🇸🇬SG_7|GPT⁺-JP|B004-260618
-  - 🇩🇪DE_2|B004-260618
-  - 🇳🇱NL_11|GPT⁺-NL|B007-260618
-  - 🇬🇧GB_2|GPT-JP|B004-260618
-  - 🇺🇸US_46|GPT⁺-ID|B004-260618
-  - 🇩🇪DE_3|GPT⁺-DE|M003-260806
-  - 🇬🇧GB_3|GPT⁺-JP|B004-260618
-  - 🇫🇷FR_1|GPT⁺-JP|B004-260618
-  - 🇸🇬SG_8|GPT-JP|B004-260618
-  - 🇯🇵JP_12|GPT⁺-JP|B004-260618
-  - 🇺🇸US_47|M003-260806
-  - 🇺🇸US_48|GPT⁺-DE|M003-260806
-  - 🇺🇸US_49|GPT⁺-DE|B004-260618
-  - 🇺🇸US_50|M003-260806
-  - 🇸🇬SG_9|GPT-JP|B004-260618
-  - 🇺🇸US_51|GPT-JP|B004-260618
+  - 🇯🇵JP_4|GPT⁺-JP|B007-260618
+  - 🇯🇵JP_5|GPT⁺-JP|M003-260806
+  - 🇺🇸US_53|GPT⁺-US|B007-260618
+  - 🇺🇸US_54|GPT⁺-DE|B004-260618
+  - 🇺🇸US_55|GPT⁺-US|B004-260618
+  - 🇺🇸US_56|GPT⁺-ID|B004-260618
+  - 🇺🇸US_57|GPT⁺-US|B004-260618
+  - 🇺🇸US_58|B004-260618
+  - 🇸🇬SG_8|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_6|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_7|GPT⁺-JP|A004-260618
+  - 🇺🇸US_59|M003-260806
+  - 🇺🇸US_60|GPT⁺-DE|M003-260806
+  - 🇺🇸US_61|GPT⁺-US|B004-260618
+  - 🇺🇸US_62|GPT⁺-DE|B004-260618
+  - 🇸🇬SG_9|GPT⁺-JP|B004-260618
   - 🇸🇬SG_10|GPT⁺-JP|M003-260806
-  - 🇺🇸US_52|GPT⁺-DE|M003-260806
-  - ❓Other_2|M003-260806
-  - 🇺🇸US_53|GPT-US|B004-260618
-  - 🇺🇸US_54|GPT⁺-DE|M003-260806
+  - 🇯🇵JP_8|GPT⁺-JP|M003-260806
   - 🇸🇬SG_11|GPT⁺-JP|B004-260618
-  - 🇸🇬SG_12|GPT⁺|B004-260618
+  - 🇸🇬SG_12|GPT-JP|B004-260618
   - 🇸🇬SG_13|GPT⁺-JP|B004-260618
   - 🇸🇬SG_14|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_13|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_14|GPT⁺-JP|M003-260806
-  - 🇸🇬SG_15|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_15|GPT⁺-JP|M003-260806
-  - 🇭🇰HK_3|M003-260806
-  - 🇯🇵JP_16|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_17|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_9|GPT⁺-JP|B004-260618
+  - 🇸🇬SG_15|GPT⁺|B004-260618
+  - 🇯🇵JP_10|GPT⁺-JP|B004-260618
   - 🇸🇬SG_16|GPT⁺-JP|B004-260618
-  - 🇸🇬SG_17|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_18|GPT⁺-JP|F003-260618
-  - 🇯🇵JP_19|GPT⁺-JP|M003-260806
-  - 🇭🇰HK_4|GPT⁺-SG|B004-260618
-  - 🇯🇵JP_20|GPT⁺-JP|B004-260618
-  - 🇸🇬SG_18|GPT⁺-JP|M003-260806
-  - 🇯🇵JP_21|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_22|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_23|GPT⁺-JP|B004-260618
-  - 🇸🇬SG_19|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_24|GPT-JP|M003-260806
-  - 🇸🇬SG_20|GPT⁺|M003-260806
-  - 🇭🇰HK_5|GPT⁺-SG|M003-260806
+  - 🇯🇵JP_11|GPT-JP|B007-260618
+  - 🇸🇬SG_17|GPT⁺|B004-260618
+  - 🇯🇵JP_12|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_13|GPT⁺-JP|M003-260806
+  - 🇸🇬SG_18|GPT-JP|B004-260618
+  - 🇯🇵JP_14|GPT⁺-JP|B007-260618
+  - 🇸🇬SG_19|GPT⁺-SG|A004-260618
+  - 🇯🇵JP_15|GPT-JP|M003-260806
+  - 🇭🇰HK_2|M003-260806
+  - 🇯🇵JP_16|GPT-JP|B004-260618
+  - 🇯🇵JP_17|GPT⁺-JP|B004-260618
+  - 🇸🇬SG_20|GPT⁺-JP|B004-260618
   - 🇸🇬SG_21|GPT⁺-JP|B004-260618
   - 🇸🇬SG_22|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_25|GPT⁺-JP|M003-260806
+  - 🇯🇵JP_18|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_19|GPT⁺-JP|F003-260618
+  - 🇯🇵JP_20|GPT⁺-JP|M003-260806
+  - 🇭🇰HK_3|GPT⁺-SG|B004-260618
+  - 🇯🇵JP_21|GPT⁺-JP|B004-260618
   - 🇸🇬SG_23|GPT⁺-JP|M003-260806
-  - 🇯🇵JP_26|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_22|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_23|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_24|GPT⁺|B004-260618
   - 🇸🇬SG_24|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_27|GPT⁺-JP|B004-260618
-  - 🇸🇬SG_25|GPT⁺|M003-260806
-  - 🇯🇵JP_28|GPT⁺-JP|M003-260806
-  - 🇸🇬SG_26|GPT⁺-JP|M003-260806
-  - 🇯🇵JP_29|GPT⁺-JP|B004-260618
-  - 🇹🇼TW_1|GPT⁺-TW|A004-260618
+  - 🇯🇵JP_25|GPT⁺-JP|M003-260806
+  - 🇸🇬SG_25|GPT⁺-JP|M003-260806
+  - 🇭🇰HK_4|GPT⁺-SG|M003-260806
+  - 🇸🇬SG_26|GPT⁺-JP|B004-260618
   - 🇸🇬SG_27|GPT⁺-JP|B004-260618
-  - 🇸🇬SG_28|GPT⁺|B004-260618
-  - 🇯🇵JP_30|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_31|GPT⁺-JP|M003-260806
+  - 🇯🇵JP_26|GPT⁺-JP|M003-260806
+  - 🇸🇬SG_28|GPT⁺-JP|M003-260806
+  - 🇯🇵JP_27|GPT⁺-JP|B004-260618
   - 🇸🇬SG_29|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_28|GPT-JP|B004-260618
   - 🇸🇬SG_30|GPT⁺-JP|M003-260806
-  - 🇸🇬SG_31|GPT⁺-JP|A004-260618
-  - 🇸🇬SG_32|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_29|GPT⁺-JP|M003-260806
+  - 🇸🇬SG_31|GPT⁺|M003-260806
+  - 🇸🇬SG_32|GPT⁺-JP|M003-260806
+  - 🇯🇵JP_30|GPT⁺-JP|B004-260618
+  - 🇹🇼TW_1|GPT⁺-TW|A004-260618
+  - 🇸🇬SG_33|GPT⁺-JP|B004-260618
+  - 🇸🇬SG_34|GPT-JP|B004-260618
+  - 🇯🇵JP_31|GPT⁺-JP|B004-260618
   - 🇯🇵JP_32|GPT⁺-JP|M003-260806
-  - 🇸🇬SG_33|GPT⁺-SG|M003-260806
+  - 🇸🇬SG_35|GPT⁺-JP|B004-260618
+  - 🇸🇬SG_36|GPT⁺-JP|M003-260806
+  - 🇸🇬SG_37|GPT⁺-JP|A004-260618
+  - 🇸🇬SG_38|GPT⁺-JP|B004-260618
   - 🇯🇵JP_33|GPT⁺-JP|M003-260806
-  - 🇸🇬SG_34|GPT⁺|B004-260618
   - 🇯🇵JP_34|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_35|GPT⁺-JP|B004-260618
-  - 🇸🇬SG_35|GPT⁺|B004-260618
-  - 🇸🇬SG_36|GPT⁺-JP|B004-260618
-  - 🇯🇵JP_36|GPT⁺|B004-260618
-  - 🇯🇵JP_37|GPT-JP|B004-260618
-  - ❓Other_3
-  - 🇹🇼TW_2|GPT⁺-TW
-  - 🇭🇰HK_6|GPT⁺-TW
-  - 🇸🇬SG_37|GPT⁺-JP|M003-260806
-  - 🇸🇬SG_38|GPT-JP|M003-260806
+  - 🇯🇵JP_35|GPT⁺-JP|M003-260806
+  - 🇯🇵JP_36|GPT⁺-JP|A004-260618
   - 🇸🇬SG_39|GPT⁺-JP|B004-260618
   - 🇸🇬SG_40|GPT⁺-JP|B004-260618
-  - 🇸🇬SG_41|GPT⁺-JP|M003-260806
-  - 🇸🇬SG_42|GPT⁺|B004-260618
-  - 🇸🇬SG_43|GPT⁺-JP|M003-260806
+  - 🇯🇵JP_37|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_38|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_39|GPT⁺-JP|B004-260618
+  - 🇸🇬SG_41|GPT⁺-JP|B004-260618
+  - 🇸🇬SG_42|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_40|GPT⁺|B004-260618
+  - 🇯🇵JP_41|GPT⁺-JP|B004-260618
+  - 🇯🇵JP_42|GPT⁺-JP|B004-260618
+  - 🇹🇼TW_2|GPT⁺-TW
+  - 🇹🇼TW_3|GPT⁺-TW
+  - 🇭🇰HK_5|GPT⁺-TW
+  - 🇸🇬SG_43|GPT⁺|M003-260806
   - 🇸🇬SG_44|GPT⁺-JP|B004-260618
   - 🇸🇬SG_45|GPT⁺-JP|M003-260806
+  - 🇯🇵JP_43|GPT⁺-JP|B007-260618
   - 🇸🇬SG_46|GPT⁺-JP|B004-260618
-  - 🇹🇼TW_3|GPT⁺|B004-260618
-  - 🇸🇬SG_47|GPT⁺-JP|M003-260806
-  - 🇸🇬SG_48|GPT-JP|B004-260618
-  - 🇸🇬SG_49|GPT-JP|B004-260618
-  - 🇸🇬SG_50|GPT⁺-JP|M003-260806
-  - 🇯🇵JP_38|GPT⁺-JP|B004-260618
-  - 🇸🇬SG_51|GPT-JP|M003-260806
+  - 🇸🇬SG_47|GPT⁺-JP|B004-260618
+  - 🇸🇬SG_48|GPT⁺-JP|M003-260806
+  - 🇸🇬SG_49|GPT⁺-JP|B004-260618
+  - 🇸🇬SG_50|GPT⁺|B004-260618
+  - 🇸🇬SG_51|GPT⁺-JP|M003-260806
+  - 🇸🇬SG_52|GPT⁺-JP|B004-260618
+  - 🇸🇬SG_53|GPT⁺-JP|M003-260806
+  - 🇸🇬SG_54|GPT⁺-JP|B004-260618
+  - 🇹🇼TW_4|GPT⁺-DE|B004-260618
+  - 🇸🇬SG_55|GPT⁺-JP|B004-260618
+  - 🇸🇬SG_56|GPT⁺-JP|M003-260806
+  - 🇸🇬SG_57|GPT⁺-SG|B004-260618
+  - 🇸🇬SG_58|GPT⁺-JP|B004-260618
+  - 🇸🇬SG_59|GPT-JP|B004-260618
+  - 🇸🇬SG_60|GPT⁺-JP|B004-260618
+  - 🇭🇰HK_6|M003-260806
+  - 🇸🇬SG_61|GPT⁺-JP|M003-260806
+  - 🇯🇵JP_44|GPT⁺-JP|B004-260618
+  - 🇸🇬SG_62|GPT⁺-JP|M003-260806
+  - 🇸🇬SG_63|GPT-US
 - name: ♻️兜底
   type: url-test
   proxies:
-  - 🇯🇵JP_1|GPT⁺-JP
-  - 🇯🇵JP_2|GPT
-  - 🇯🇵JP_3|GPT⁺-JP
-  - 🇯🇵JP_4|GPT⁺-JP
-  - 🇺🇸US_1|GPT-US
+  - 🇩🇪DE_1|GPT⁺-DE
+  - 🇩🇪DE_2|GPT⁺-DE
+  - 🇮🇹IT_1|GPT⁺-IT
+  - 🇩🇪DE_3|GPT⁺-DE
+  - 🇮🇹IT_2|GPT⁺-IT
+  - 🇩🇪DE_4|GPT⁺-DE
+  - 🇪🇸ES_1|GPT⁺-ES
+  - 🇮🇹IT_3|GPT⁺-IT
+  - 🇮🇹IT_4|GPT⁺-IT
+  - 🇮🇹IT_5|GPT⁺-IT
+  - 🇳🇱NL_1
+  - 🇪🇸ES_2|GPT⁺-ES
+  - 🇺🇸US_1|GPT⁺-US
   - 🇺🇸US_2|GPT⁺-US
   - 🇺🇸US_3|GPT⁺-US
   - 🇺🇸US_4|GPT⁺-US
+  - ❓Other_1|GPT
   - 🇺🇸US_5|GPT⁺-US
-  - 🇯🇵JP_5|GPT⁺-JP
-  - 🇯🇵JP_6|GPT⁺-JP
-  - 🇨🇦CA_1|GPT⁺-CA
-  - 🇺🇸US_6|GPT⁺-US
-  - 🇯🇵JP_7|GPT⁺-JP
-  - 🇯🇵JP_8|GPT⁺-JP
-  - 🇺🇸US_7|GPT⁺-US
-  - 🇯🇵JP_9|GPT⁺-JP
-  - 🇦🇺AU_1|GPT⁺-AU
-  - 🇺🇸US_8|GPT⁺-US
-  - 🇺🇸US_9|GPT⁺-US
-  - 🇿🇦ZA_1|GPT⁺-ZA
-  - 🇸🇬SG_1|GPT⁺-SG
-  - 🇦🇺AU_2|GPT⁺-AU
-  - 🇺🇸US_10|GPT⁺-US
-  - 🇦🇹AT_1|GPT⁺-AT
-  - 🇺🇸US_11|GPT⁺-US
-  - 🇺🇸US_12|GPT⁺-US
-  - 🇺🇸US_13|GPT⁺-US
-  - 🇺🇸US_14|GPT⁺-US
-  - 🇨🇦CA_2|GPT⁺-CA
-  - 🇨🇦CA_3|GPT⁺-CA
-  - 🇸🇬SG_2|GPT⁺-SG
-  - 🇨🇦CA_4|GPT⁺-CA
-  - 🇨🇦CA_5|GPT⁺-CA
-  - 🇸🇬SG_3|GPT⁺-SG
-  - 🇦🇺AU_3|GPT⁺-AU
-  - 🇨🇦CA_6|GPT⁺-CA
-  - 🇺🇸US_15|GPT⁺-US
-  - 🇺🇸US_16|GPT⁺-US
-  - 🇺🇸US_17|GPT⁺-US
-  - 🇳🇱NL_1|GPT⁺-NL
-  - 🇳🇱NL_2|GPT⁺-NL
-  - 🇯🇵JP_10|GPT⁺-JP
-  - 🇭🇰HK_1|GPT-TW
+  - 🇯🇵JP_1|GPT⁺-JP
   - 🇵🇱PL_1|GPT⁺-PL
+  - 🇳🇱NL_2|GPT⁺-NL
+  - 🇨🇦CA_1|GPT⁺-CA
   - 🇳🇱NL_3|GPT⁺-NL
-  - 🇺🇸US_18
-  - 🇺🇸US_19|GPT⁺-US|M003-260806
+  - 🇺🇸US_6
+  - 🇺🇸US_7|GPT⁺-US
+  - 🇰🇷KR_1|GPT⁺-US
+  - 🇮🇹IT_6|GPT⁺-US
+  - 🇺🇸US_8|GPT⁺-US
+  - 🇺🇸US_9|GPT⁺-SG
+  - 🇺🇸US_10|GPT⁺-US
+  - 🇺🇸US_11|GPT⁺
+  - 🇺🇸US_12
+  - 🇺🇸US_13|GPT⁺-DE
+  - 🇩🇪DE_5|GPT⁺-DE
+  - 🇩🇪DE_6|GPT⁺-NL
+  - 🇺🇸US_14|GPT⁺-DE
+  - 🇯🇵JP_2|GPT⁺-JP|B007-260618
+  - 🇺🇸US_15|GPT⁺-US|M003-260806
+  - 🇩🇪DE_7|M003-260806
+  - 🇨🇭CH_1|GPT⁺-CH|M003-260806
+  - 🇸🇬SG_1|GPT⁺-JP|B004-260618
+  - 🇺🇸US_16|GPT⁺-DE|M003-260806
+  - 🇺🇸US_17|GPT⁺-US|B004-260618
+  - 🇺🇸US_18|GPT⁺-US|A004-260618
+  - 🇺🇸US_19|GPT⁺-DE|M003-260806
   - 🇺🇸US_20|GPT⁺-DE|M003-260806
-  - 🇺🇸US_21|GPT⁺-US|A004-260618
+  - 🇺🇸US_21|GPT⁺-DE|M003-260806
+  - 🇺🇸US_22|GPT⁺-US|M003-260806
+  - 🇳🇱NL_4|GPT⁺-NL|A003-260618
+  - 🇺🇸US_23|GPT⁺-DE|B006-260618
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
