@@ -1,20 +1,20 @@
 {
  "status": "ok",
- "passed": 105,
- "prev": 99,
- "added_vs_prev": 6,
- "removed_vs_prev": 0,
- "ai_count": 24,
+ "passed": 93,
+ "prev": 105,
+ "added_vs_prev": 0,
+ "removed_vs_prev": 12,
+ "ai_count": 20,
  "ai_region_counts": {
   "日本": 8,
-  "新加坡": 1,
-  "美国": 15
+  "新加坡": 2,
+  "美国": 10
  },
  "ai_region_src_counts": {
-  "ip": 24
+  "ip": 20
  },
  "per_source_passed": {
   "haiwanai": 35,
-  "Barabama": 70
+  "Barabama": 58
  }
 }
