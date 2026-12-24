@@ -1,13 +1,13 @@
 {
  "haiwanai": {
-  "runs": 16,
-  "fetch_ok": 15,
-  "nodes": 37,
-  "passed": 35,
+  "runs": 17,
+  "fetch_ok": 16,
+  "nodes": 39,
+  "passed": 36,
   "low_streak": 0,
   "disabled": false,
-  "last_pushed": "2026-12-24T09:30:43Z",
-  "survival": 0.946
+  "last_pushed": "2026-12-24T16:05:51Z",
+  "survival": 0.923
  },
  "ifengs007": {
   "runs": 0,
@@ -19,7 +19,7 @@
   "last_pushed": "2026-01-23T14:19:40Z"
  },
  "jichangx": {
-  "runs": 16,
+  "runs": 17,
   "fetch_ok": 0,
   "nodes": 0,
   "passed": 0,
@@ -38,13 +38,13 @@
   "survival": 0.0
  },
  "Barabama": {
-  "runs": 16,
-  "fetch_ok": 16,
+  "runs": 17,
+  "fetch_ok": 17,
   "nodes": 300,
-  "passed": 58,
-  "low_streak": 1,
+  "passed": 51,
+  "low_streak": 2,
   "disabled": false,
   "last_pushed": "2026-12-24T11:10:42Z",
-  "survival": 0.193
+  "survival": 0.17
  }
 }
