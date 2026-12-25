@@ -5,7 +5,7 @@
   "pushed": "2026-12-24T16:05:51Z"
  },
  "ifengs007": {
-  "skipped": "stale 335d > 7d",
+  "skipped": "stale 336d > 7d",
   "pushed": "2026-01-23T14:19:40Z"
  },
  "jichangx": {
@@ -20,8 +20,8 @@
   "pushed": "2026-12-24T11:10:42Z"
  },
  "_dropped_bad_ip_region": 6,
- "_region_by_ip": 331,
- "_region_by_name": 2,
+ "_region_by_ip": 330,
+ "_region_by_name": 3,
  "_total_pending": 333,
  "_top_server_share": 0.045,
  "_failures": [],

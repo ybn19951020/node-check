@@ -1,7 +1,7 @@
 {
  "haiwanai": {
-  "runs": 17,
-  "fetch_ok": 16,
+  "runs": 18,
+  "fetch_ok": 17,
   "nodes": 39,
   "passed": 36,
   "low_streak": 0,
@@ -19,7 +19,7 @@
   "last_pushed": "2026-01-23T14:19:40Z"
  },
  "jichangx": {
-  "runs": 17,
+  "runs": 18,
   "fetch_ok": 0,
   "nodes": 0,
   "passed": 0,
@@ -38,13 +38,13 @@
   "survival": 0.0
  },
  "Barabama": {
-  "runs": 17,
-  "fetch_ok": 17,
+  "runs": 18,
+  "fetch_ok": 18,
   "nodes": 300,
-  "passed": 51,
-  "low_streak": 2,
-  "disabled": false,
+  "passed": 56,
+  "low_streak": 3,
+  "disabled": true,
   "last_pushed": "2026-12-24T11:10:42Z",
-  "survival": 0.17
+  "survival": 0.187
  }
 }
