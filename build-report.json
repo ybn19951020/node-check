@@ -4,17 +4,17 @@
  "prev": 92,
  "added_vs_prev": 0,
  "removed_vs_prev": 58,
- "ai_count": 13,
+ "ai_count": 10,
  "ai_region_counts": {
   "日本": 5,
-  "新加坡": 2,
-  "美国": 6
+  "美国": 4,
+  "新加坡": 1
  },
  "ai_region_src_counts": {
-  "ip": 13
+  "ip": 10
  },
  "per_source_passed": {
   "haiwanai": 34
  },
- "failure_reason": "anomaly: passed=34 prev=92 ai=13; kept previous version"
+ "failure_reason": "anomaly: passed=34 prev=92 ai=10; kept previous version"
 }
