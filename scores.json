@@ -1,13 +1,13 @@
 {
  "haiwanai": {
-  "runs": 26,
-  "fetch_ok": 25,
+  "runs": 27,
+  "fetch_ok": 26,
   "nodes": 42,
-  "passed": 39,
+  "passed": 37,
   "low_streak": 0,
   "disabled": false,
   "last_pushed": "2026-12-27T16:05:47Z",
-  "survival": 0.929
+  "survival": 0.881
  },
  "ifengs007": {
   "runs": 0,
@@ -19,7 +19,7 @@
   "last_pushed": "2026-01-23T14:19:40Z"
  },
  "jichangx": {
-  "runs": 26,
+  "runs": 27,
   "fetch_ok": 0,
   "nodes": 0,
   "passed": 0,
