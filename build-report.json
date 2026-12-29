@@ -1,20 +1,20 @@
 {
  "status": "fallback",
- "passed": 37,
+ "passed": 38,
  "prev": 92,
  "added_vs_prev": 0,
- "removed_vs_prev": 55,
- "ai_count": 11,
+ "removed_vs_prev": 54,
+ "ai_count": 10,
  "ai_region_counts": {
   "日本": 5,
-  "新加坡": 3,
+  "新加坡": 2,
   "美国": 3
  },
  "ai_region_src_counts": {
-  "ip": 11
+  "ip": 10
  },
  "per_source_passed": {
-  "haiwanai": 37
+  "haiwanai": 38
  },
- "failure_reason": "anomaly: passed=37 prev=92 ai=11; kept previous version"
+ "failure_reason": "anomaly: passed=38 prev=92 ai=10; kept previous version"
 }
