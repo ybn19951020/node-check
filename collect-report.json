@@ -1,11 +1,11 @@
 {
  "haiwanai": {
-  "fetched": 160,
-  "kept": 46,
-  "pushed": "2026-12-29T16:05:55Z"
+  "fetched": 141,
+  "kept": 48,
+  "pushed": "2026-12-30T16:06:13Z"
  },
  "ifengs007": {
-  "skipped": "stale 341d > 7d",
+  "skipped": "stale 342d > 7d",
   "pushed": "2026-01-23T14:19:40Z"
  },
  "jichangx": {
@@ -18,10 +18,10 @@
   "skipped": "disabled"
  },
  "_dropped_bad_ip_region": 0,
- "_region_by_ip": 46,
+ "_region_by_ip": 48,
  "_region_by_name": 0,
- "_total_pending": 46,
- "_top_server_share": 0.13,
+ "_total_pending": 48,
+ "_top_server_share": 0.021,
  "_failures": [],
  "_status": "ok"
 }
